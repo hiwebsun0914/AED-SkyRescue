@@ -1,0 +1,17 @@
+# Large local scene/drone data, kept in place across source checkpoints.
+/public/assets/
+/preview/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+
+# External runtime, branding, release archives
+/public/brand/
+/public/Cesium/
+*.zip
+/dist/
+/outputs/
+/work/

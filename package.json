@@ -1,0 +1,14 @@
+{
+  "name": "sysu-aed-training",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:serial": "python -m unittest discover -s tests -p test_*.py -v"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
