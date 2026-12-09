@@ -12,6 +12,7 @@ const types = { '.html':'text/html; charset=utf-8','.js':'text/javascript; chars
 let bridge = { connected:false, axes:[0,0,0,0], buttons:[], time:0, message:'DJI 串口桥接正在启动' };
 let serialChild;
 const controlPort=port+2;
+const udpPort=port+1;
 const controlClients=new Set();
 const controlServer=http.createServer((req,res)=>{
  const origin=req.headers.origin;
@@ -42,7 +43,7 @@ udp.on('message', data => {
   } catch {}
 });
 udp.on('error', e => console.warn('输入桥接端口不可用：', e.message));
-udp.bind(4174, '127.0.0.1');
+udp.bind(udpPort, '127.0.0.1');
 const server = http.createServer(async (req,res) => {
   try {
     const url = new URL(req.url, 'http://localhost');
@@ -87,9 +88,9 @@ const server = http.createServer(async (req,res) => {
 server.on('error',e=>{console.error(e.message);udp.close();process.exitCode=1;});
 server.listen(port,'127.0.0.1',()=>{
  controlServer.listen(controlPort,'127.0.0.1',()=>console.log(`独立输入数据流 → http://localhost:${controlPort}/stream`));
- console.log(`中大校园 AED 投递训练 → http://localhost:${port}\n本地摇杆桥接：UDP 127.0.0.1:4174`);
+ console.log(`中大校园 AED 投递训练 → http://localhost:${port}\n本地摇杆桥接：UDP 127.0.0.1:${udpPort}`);
  if(process.env.DJI_BRIDGE==='off')return;
- const args=['-u',path.join(root,'tools','dji_serial_bridge.py')];
+ const args=['-u',path.join(root,'tools','dji_serial_bridge.py'),'--udp-port',String(udpPort)];
  if(process.env.DJI_COM)args.push('--port',process.env.DJI_COM);
  serialChild=spawn(process.env.DJI_PYTHON||'python',args,{cwd:root,windowsHide:true,stdio:['ignore','pipe','pipe']});
  serialChild.stdout.on('data',data=>process.stdout.write('[DJI] '+data));

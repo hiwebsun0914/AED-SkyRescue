@@ -1,16 +1,22 @@
 import {clamp,axisValue,newFlight,stepFlight,deliveryStatus,advanceDrop} from './flight.js';
-import {applyQuality,qualityPresets} from './quality.js';
+import {applyQuality,qualityPresets,AdaptiveQuality} from './quality.js';
 import {ControllerLink,streamController} from './controller-link.js';
 import {deliveryView,dropPressed} from './delivery.js';
 import {StartGesture} from './start-gesture.js';
 import {DEFAULT_SPAWN,missionPlans,missionPosition,chooseMission} from './missions.js';
 import {GimbalCamera} from './gimbal.js';
+import {FlightGuide,FLIGHT_LESSONS} from './flight-guide.js';
+import {TilePrefetcher,waitForDetail} from './tile-prefetch.js';
+import {ViewStreaming,OrbitTransition} from './view-streaming.js';
+import {FlightAttitude,modelOrientation} from './attitude.js';
+import {inspectRenderer} from './renderer-info.js';
+import {installBasemap} from './basemap.js';
 const C=window.Cesium, $=id=>document.getElementById(id);
-const defaults=()=>({source:'bridge',djiIntegrated:true,quality:'high',device:'',deadzone:.08,dropButton:0,pauseButton:1,actionVersion:2,model:'Normal_Drone',modelHeading:0,wind:'off',gimbalSpeed:40,gimbalInvert:'normal',gimbalAxis:4,channels:{yaw:{axis:0,invert:false,center:0},up:{axis:1,invert:true,center:0},right:{axis:2,invert:false,center:0},forward:{axis:3,invert:true,center:0}}});
+const defaults=()=>({source:'bridge',djiIntegrated:true,quality:'smooth',device:'',deadzone:.08,dropButton:0,pauseButton:1,actionVersion:2,model:'Normal_Drone',modelHeading:0,wind:'off',gimbalSpeed:40,gimbalInvert:'normal',gimbalAxis:4,channels:{yaw:{axis:0,invert:false,center:0},up:{axis:1,invert:true,center:0},right:{axis:2,invert:false,center:0},forward:{axis:3,invert:true,center:0}}});
 function stored(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fallback;}catch{return fallback;}}
 let settings=Object.assign(defaults(),stored('skyrescue-settings',{}));
 if(stored('skyrescue-settings',{}).actionVersion!==2){settings.dropButton=0;settings.pauseButton=1;settings.actionVersion=2;}
-if(!qualityPresets[settings.quality])settings.quality='high';
+if(!qualityPresets[settings.quality])settings.quality='smooth';
 if(!stored('skyrescue-settings',{}).djiIntegrated){settings.source='bridge';settings.djiIntegrated=true;try{localStorage.setItem('skyrescue-settings',JSON.stringify(settings));}catch{}}
 if(!settings.channels || !['yaw','up','right','forward'].every(k=>settings.channels[k])) settings=defaults();
 function save(){try{localStorage.setItem('skyrescue-settings',JSON.stringify(settings));}catch{}}
@@ -22,7 +28,15 @@ const controls={yaw:0,up:0,right:0,forward:0};
 const markerEntities=[];
 const controllerLink=new ControllerLink();
 const startGesture=new StartGesture();
+const flightGuide=new FlightGuide();
 const gimbal=new GimbalCamera();
+const attitude=new FlightAttitude();
+const adaptiveQuality=new AdaptiveQuality();
+const tilePrefetcher=new TilePrefetcher();
+const viewStreaming=new ViewStreaming();
+const orbitTransition=new OrbitTransition();
+let lastCameraState,orientationCache;
+let rendererInfo={name:'正在检测图形设备',kind:'integrated',concurrency:2,software:false,discrete:false};
 const controllerStream=streamController(controllerLink);
 let inputHover=false,pendingTiles=0,processingTiles=0,failedTiles=0,loadedTiles=0;
 let overview=true,previousDrop=false,deliveryActive=false;
@@ -30,6 +44,19 @@ let missionPool=[],lastMissionId=stored('aed-last-mission',null);
 let resultUntil=0;
 const world=p=>C.Matrix4.multiplyByPoint(enu,new C.Cartesian3(p.x,p.y,p.z),new C.Cartesian3());
 const local=p=>C.Matrix4.multiplyByPoint(inverse,p,new C.Cartesian3());
+const modelResources=new Map();
+async function modelResource(key){
+ if(!modelResources.has(key))modelResources.set(key,(async()=>{
+  const optimized=`/assets/Drone/optimized/${key}.glb`;
+  try{if((await fetch(optimized,{method:'HEAD'})).ok)return optimized;}catch{}
+  return `/assets/Drone/${key}.glb`;
+ })());
+ return modelResources.get(key);
+}
+async function refreshDroneModel(){
+ const key=settings.model,uri=await modelResource(key);
+ if(drone&&settings.model===key)drone.model.uri=uri;
+}
 const font='14px "Microsoft YaHei", sans-serif';
 function toast(text,duration=4){$('toast').textContent=text;$('toast').classList.add('visible');toastUntil=performance.now()+duration*1000;}
 function pause(reason='任务已暂停，再次按 P 继续'){if(status==='running'&&!paused){paused=true;keys.clear();dropHeld=false;deliveryActive=false;flight.hold=0;flight.vx=flight.vy=flight.vz=0;toast(reason,8);}}
@@ -38,9 +65,18 @@ function fail(message){status='error';$('mapStatus').textContent='载入失败';
 async function init(){
  try{
   if(!C)throw Error('Cesium 引擎未加载，请通过启动游戏.cmd 访问。');
+  viewStreaming.attach(C.RequestScheduler,location.origin);
   C.Ion.defaultAccessToken='';
-  viewer=new C.Viewer('globe',{imageryProvider:false,baseLayer:false,terrainProvider:new C.EllipsoidTerrainProvider(),animation:false,timeline:false,baseLayerPicker:false,geocoder:false,homeButton:false,sceneModePicker:false,navigationHelpButton:false,fullscreenButton:false,selectionIndicator:false,infoBox:false,shouldAnimate:true,scene3DOnly:true,contextOptions:{webgl:{alpha:false}}});
+  viewer=new C.Viewer('globe',{imageryProvider:false,baseLayer:false,terrainProvider:new C.EllipsoidTerrainProvider(),animation:false,timeline:false,baseLayerPicker:false,geocoder:false,homeButton:false,sceneModePicker:false,navigationHelpButton:false,fullscreenButton:false,selectionIndicator:false,infoBox:false,shouldAnimate:true,scene3DOnly:true,contextOptions:{webgl:{alpha:false,antialias:true,powerPreference:'high-performance'}}});
+  rendererInfo=inspectRenderer(viewer.scene.canvas);viewStreaming.configureDevice(rendererInfo);
+  $('gpuBadge').textContent=rendererInfo.software?'软件渲染':rendererInfo.discrete?'独显 · 自动加载':/intel/i.test(rendererInfo.name)?'核显 · 自动加载':'标准图形模式';
+  $('gpuBadge').dataset.kind=rendererInfo.kind;$('gpuBadge').title=rendererInfo.name;
+  $('gpuStatus').textContent=`图形设备：${rendererInfo.name}${rendererInfo.software?'。当前为软件渲染，请使用“打开独显窗口.cmd”重新打开。':`。自动请求并发上限 ${rendererInfo.concurrency}。`}`;
+  $('gpuStatus').classList.toggle('software-warning',rendererInfo.software);
+  if(rendererInfo.software)toast('当前浏览器使用软件渲染。请使用项目内“打开独显窗口.cmd”，提升实际绘制速度。',12);
   viewer.scene.globe.baseColor=C.Color.fromCssColorString('#253c47');viewer.scene.globe.depthTestAgainstTerrain=true;
+  viewer.scene.globe.maximumScreenSpaceError=3;viewer.scene.globe.tileCacheSize=128;
+  installBasemap(C,viewer,text=>{$('basemapStatus').textContent=text;});
   viewer.scene.backgroundColor=C.Color.fromCssColorString('#071821');viewer.scene.fog.enabled=false;
   viewer.scene.screenSpaceCameraController.enableInputs=false;
   viewer.scene.globe.enableLighting=false;viewer.shadows=false;
@@ -86,13 +122,17 @@ async function init(){
   // use the visible fallback training platform rather than silently removing a site.
   selectMission(false);
   flight=newFlight(home);ground=home.z;worldPosition=world(flight);
-  drone=viewer.entities.add({name:'AED 救援无人机',position:new C.CallbackProperty(()=>worldPosition,false),orientation:new C.CallbackProperty(()=>C.Transforms.headingPitchRollQuaternion(worldPosition,new C.HeadingPitchRoll(flight.yaw+Number(settings.modelHeading)*Math.PI/180,clamp(-Math.hypot(flight.vx,flight.vy)*.012,-.2,.2),0)),false),model:{uri:`/assets/Drone/${settings.model}.glb`,scale:1,minimumPixelSize:70,maximumScale:80,silhouetteColor:C.Color.fromCssColorString('#72f5c4'),silhouetteSize:1.5},viewFrom:new C.Cartesian3(0,-50,30)});
+  drone=viewer.entities.add({name:'AED 救援无人机',position:new C.CallbackProperty(()=>worldPosition,false),orientation:new C.CallbackProperty(()=>orientationCache=modelOrientation(C,worldPosition,flight,attitude,Number(settings.modelHeading),orientationCache),false),model:{uri:await modelResource(settings.model),scale:1,minimumPixelSize:70,maximumScale:80,silhouetteColor:C.Color.fromCssColorString('#72f5c4'),silhouetteSize:1.5},viewFrom:new C.Cartesian3(0,-50,30)});
   trailEntity=viewer.entities.add({polyline:{positions:new C.CallbackProperty(()=>trail,false),width:2,material:C.Color.fromCssColorString('#72f5c4').withAlpha(.65)}});
+  $('mapStatus').textContent='补齐起点最高层近景…';updateCamera();
+  const detailed=await waitForDetail(viewer,tileset);
+  if(!detailed)toast('精细瓦片仍在后台加载，可先起飞或停留等待。',6);
+  tilePrefetcher.init();
   status='ready';tilesReady=true;$('startBtn').disabled=false;$('startBtn').textContent='开始训练 →';$('mapStatus').textContent='城市实景 · 本地加载';
   $('sceneInfo').textContent=`CESIUM ${C.VERSION} · ${fallbacks?'训练平台':'实景起降点'}`;
   $('taskHint').textContent='等待开始';
   showSpawn();
-  updateCamera();
+  updateCamera();hud();
  }catch(e){fail(e.message);}
 }
 function addPad(p,isHome,index){
@@ -114,7 +154,7 @@ function selectMission(commit=true){
 function start(){
  if(status==='error'){location.reload();return;}
  if(!tilesReady)return;
- startGesture.reset();
+ startGesture.reset();flightGuide.reset();attitude.reset();orbitTransition.reset();trailDistance=0;
  resultUntil=0;
  selectMission();
  surfaceProbe=undefined;
@@ -133,7 +173,7 @@ function finish(success,message){
 }
 function returnToStandby(){
  if(!tilesReady)return;
- resultUntil=0;$('result').close();startGesture.reset();keys.clear();
+ resultUntil=0;$('result').close();startGesture.reset();flightGuide.reset();attitude.reset();orbitTransition.reset();surfaceProbe=undefined;trailDistance=0;keys.clear();
  deliveryActive=false;dropHeld=false;previousDrop=false;paused=false;targetIndex=0;score=0;
  flight=newFlight(home);ground=home.z;worldPosition=world(flight);trail=[];
  status='ready';overview=true;selectMission(false);
@@ -213,14 +253,18 @@ function lookAtLaunch(){
 }
 function updateCamera(){
  if(!viewer||!drone||!enu)return;
+ const state=[flight.x,flight.y,flight.z,flight.yaw,gimbal.pitch(cameraMode),cameraMode,overview,status];
+ if(lastCameraState&&state.every((value,i)=>value===lastCameraState[i])&&!orbitTransition.active)return;
+ lastCameraState=state;viewer.scene.requestRender?.();
  if(status==='ready'&&overview){
+   orbitTransition.sample({heading:0,pitch:C.Math.toRadians(gimbal.pitch(0)),range:95,zOffset:0},0,performance.now());
    lookAtLaunch();
    drone.show=true;return;
  }
  const pos=world(flight);
  const pitch=C.Math.toRadians(gimbal.pitch(cameraMode));
- if(cameraMode===0)viewer.camera.lookAt(pos,new C.HeadingPitchRange(flight.yaw,pitch,95));
- if(cameraMode===1)viewer.camera.lookAt(world({...flight,z:flight.z-20}),new C.HeadingPitchRange(0,pitch,580));
+ const orbit=orbitTransition.sample({heading:cameraMode===1?0:flight.yaw,pitch,range:cameraMode===1?580:95,zOffset:cameraMode===1?-20:0},cameraMode,performance.now());
+ if(cameraMode<2)viewer.camera.lookAt(world({...flight,z:flight.z+orbit.zOffset}),new C.HeadingPitchRange(orbit.heading,orbit.pitch,orbit.range));
  if(cameraMode===2){viewer.camera.lookAtTransform(C.Matrix4.IDENTITY);viewer.camera.setView({destination:world({...flight,z:flight.z+1}),orientation:{heading:flight.yaw,pitch,roll:0}});}
  drone.show=cameraMode!==2;
 }
@@ -241,8 +285,8 @@ function simulate(dt,input){
  const now=performance.now();
  // Depth picking reads pixels from the GPU. Reuse the sample while hovering
  // over the same surface, and refresh when its visible tiles change.
- if(now-lastSurface>180 && (!surfaceProbe || surfaceProbe.loadedTiles!==loadedTiles ||
-    Math.hypot(flight.x-surfaceProbe.x,flight.y-surfaceProbe.y)>=.25)){
+ if(now-lastSurface>(flight.z-ground>35?500:250) && (!surfaceProbe || surfaceProbe.loadedTiles!==loadedTiles ||
+    Math.hypot(flight.x-surfaceProbe.x,flight.y-surfaceProbe.y)>=1.5)){
   lastSurface=now;
   const height=surfaceAt(flight);
   ground=Number.isFinite(height)?height:-100;
@@ -272,6 +316,33 @@ function drawRadar(){
  if(sites[targetIndex]){const [x,y]=px(sites[targetIndex]);ctx.setLineDash([3,5]);ctx.strokeStyle='#ffb17866';ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(clamp(x,-120,120),clamp(y,-98,98));ctx.stroke();ctx.setLineDash([]);}
  ctx.rotate(flight.yaw);ctx.fillStyle='#72f5c4';ctx.beginPath();ctx.moveTo(0,-9);ctx.lineTo(6,6);ctx.lineTo(0,3);ctx.lineTo(-6,6);ctx.closePath();ctx.fill();ctx.restore();
 }
+function updateGuide(){
+ const phase=flightGuide.phase({status,height:flight.z-(home?.z||0),armed:startGesture.armed,blocked:paused||deliveryActive||$('settings').open||$('result').open});
+ const guide=$('flightGuide'),lesson=flightGuide.lesson;
+ guide.hidden=phase==='hidden';guide.dataset.phase=phase;guide.dataset.input=settings.source;guide.dataset.lesson=String(Boolean(lesson&&phase===lesson.id));
+ document.body.dataset.guide=phase;
+ const text={loading:['准备训练','救援场景载入中','正在定位起飞点，稍后跟随动画启动。'],start:['01 · 启动飞机','双杆内八，保持 1 秒','左摇杆推向右下 ↘，右摇杆推向左下 ↙，然后松杆回中。'],release:['01 · 手势已确认','松开双杆，回到中心','两根摇杆回中后启动飞机。'],takeoff:['02 · 缓缓起飞','左摇杆向上推','向上推左杆起飞，松杆悬停。接下来练习转向与移动。']};
+ if(text[phase]){
+  const [step,title,description]=text[phase];$('guideStep').textContent=step;$('guideTitle').textContent=title;
+  $('guideDescription').textContent=settings.source==='keyboard'?(phase==='takeoff'?'按住 W 上升，松开悬停。随后跟随提示练习飞行。':phase==='loading'?description:'点击「开始训练」或按 Enter 启动。遥控器手势如下图。'):description;
+ }else if(lesson&&phase===lesson.id){
+  $('guideStep').textContent=`飞行教程 · ${flightGuide.index+1} / ${FLIGHT_LESSONS.length}`;
+  $('guideTitle').textContent=`${lesson.arrow} ${lesson.title}`;
+  const action=settings.source==='keyboard'?`按住 ${lesson.keyboard} 键`:`${lesson.caption} ${lesson.arrow}`;
+  $('guideDescription').textContent=flightGuide.waitingRelease?`${lesson.axis==='dial'?'先松开拨轮 / 按键':'先松杆 / 松键回中'}，再${action}。`:`${action}，保持片刻。完成后自动切换下一项。`;
+  if(lesson.axis==='dial'&&!flightGuide.waitingRelease){
+   const pitch=gimbal.pitch(cameraMode);
+   $('guideDescription').textContent=(lesson.sign>0&&pitch> -1)||(lesson.sign<0&&pitch< -89)?'镜头已到角度边界，请先反向调整少许，再按提示操作。':`${action}，实际调整约 6° 即可完成；松开后保持角度。`;
+  }
+ }
+ $('guideLeftCaption').textContent=guide.dataset.lesson==='true'?(lesson.stick==='left'?`${lesson.caption} ${lesson.arrow}`:'左摇杆 · 保持回中'):phase==='takeoff'?'左摇杆 ↑ 上推':'左摇杆 ↘ 右下';
+ $('guideRightCaption').textContent=guide.dataset.lesson==='true'?(lesson.stick==='right'?`${lesson.caption} ${lesson.arrow}`:'右摇杆 · 保持回中'):phase==='takeoff'?'右摇杆 · 保持回中':'右摇杆 ↙ 左下';
+ $('guideActions').hidden=guide.dataset.lesson!=='true';
+ const cameraLesson=guide.dataset.lesson==='true'&&lesson.axis==='dial';
+ $('guideController').hidden=cameraLesson;$('gimbalGuide').hidden=!cameraLesson;
+ $('gimbalLessonCaption').textContent=phase==='camera-up'?'左后拨轮 · 镜头抬头':'左后拨轮 · 镜头俯视';
+ $('gimbalLessonAngle').textContent=`当前俯仰 ${Math.round(gimbal.pitch(cameraMode))}°`;
+}
 function hud(){
  const target=sites[0],d=target?deliveryStatus(flight,target):null;
  $('timer').textContent=`${String(Math.floor(flight.time/60)).padStart(2,'0')}:${String(Math.floor(flight.time%60)).padStart(2,'0')}`;$('timer').style.color=flight.time<60?'#ffb178':'';
@@ -297,9 +368,10 @@ function hud(){
  $('flightLabel').textContent=paused?'训练已暂停':status==='running'?(inputHover?'输入延迟 · 悬停':deliveryActive?'正在投递':d?.ready?'可以投递':'飞往投递点'):'无人机待命';
  if(tilesReady){
   const q=qualityPresets[settings.quality],done=tileset.tilesLoaded;
-  $('mapStatus').textContent=`城市实景 · ${q.label}${done?' · 当前视野就绪':' · 细节加载中'}`;
-  $('qualityStatus').textContent=`${q.label} · ${frameRate||'—'} FPS · 视野误差 ${q.error} px · 缓存目标 ${q.memory} MB · 当前使用 ${Math.round(tileset.totalMemoryUsageInBytes/1048576)} MB · 待下载 ${pendingTiles} / 处理中 ${processingTiles} · 累计载入 ${loadedTiles} 块${failedTiles?' · 失败 '+failedTiles+' 块':''}。${done?'当前视野已达到所选精度。':'正在逐层加载城市细节，请稍候。'}`;
+  $('mapStatus').textContent=`校园实景 · ${q.label} · ${viewStreaming.phase==='steady'&&done?'细节就绪':viewStreaming.label}`;
+  $('qualityStatus').textContent=`${q.label} · ${frameRate||'—'} FPS · 模型误差 ${q.error} CSS px · 渲染 ${Math.round(viewer.resolutionScale*100)}% · 缓存目标 ${q.memory} MB · 当前使用 ${Math.round(tileset.totalMemoryUsageInBytes/1048576)} MB · 待下载 ${pendingTiles} / 处理中 ${processingTiles} · ${viewStreaming.label} · 请求并发上限 ${viewStreaming.limit} · 累计载入 ${loadedTiles} 块 · 最高层预取 ${tilePrefetcher.completed} 块${failedTiles?' · 失败 '+failedTiles+' 块':''}。`;
  }
+ updateGuide();
  if(performance.now()>toastUntil)$('toast').classList.remove('visible');drawRadar();
 }
 let previous=performance.now();
@@ -317,7 +389,7 @@ function frame(now){
  if(resultUntil&&now>=resultUntil)returnToStandby();
  else if(resultUntil)$('resultCountdown').textContent=`${Math.ceil((resultUntil-now)/1000)} 秒后返回待机`;
  const input=readInput();if(input.drop)requestDelivery();
- gimbal.update(input.dial,elapsed,cameraMode,{enabled:input.gimbalEnabled,invert:settings.gimbalInvert==='reverse',speed:Number(settings.gimbalSpeed)});
+ gimbal.update(input.dial,elapsed,cameraMode,{enabled:input.gimbalEnabled,invert:settings.source!=='keyboard'&&settings.gimbalInvert==='reverse',speed:Number(settings.gimbalSpeed)});
  // A long render stall must not apply fresh stick input to a past interval.
  let remaining=Math.min(elapsed,.1);
  if(status==='running'&&!paused)flight.time=Math.max(0,flight.time-(elapsed-remaining));
@@ -327,7 +399,21 @@ function frame(now){
   trailDistance=flight.travel;
   if(trail.length>1600)trail.shift();
  }
- if(tilesReady)updateCamera();
+  const oldPitch=attitude.pitch,oldRoll=attitude.roll;
+  attitude.update(flight,Math.min(elapsed,.1),{hold:paused||inputHover||status!=='running'});
+  if(viewer&&(Math.abs(attitude.pitch-oldPitch)+Math.abs(attitude.roll-oldRoll)>1e-5))viewer.scene.requestRender?.();
+  flightGuide.update({status,height:flight.z-(home?.z||0),controls,dial:input.dial,cameraPitch:gimbal.pitch(cameraMode),cameraMode,dt:Math.min(elapsed,.1),blocked:paused||inputHover||deliveryActive||$('settings').open||$('result').open});
+  if(tilesReady){
+   viewStreaming.update({now,pitch:gimbal.pitch(cameraMode),heading:flight.yaw,mode:cameraMode,speed:Math.hypot(flight.vx,flight.vy,flight.vz),transitioning:orbitTransition.active,pending:pendingTiles,processing:processingTiles,ready:tileset.tilesLoaded,frameMs:elapsed*1000,tileset,key:settings.quality});
+   if(viewStreaming.limit>0&&viewStreaming.phase!=='steady')viewer.scene.requestRender?.();
+   updateCamera();
+   if(worldPosition){
+    const lead=world({...flight,x:flight.x+flight.vx*4,y:flight.y+flight.vy*4});
+    tilePrefetcher.update({now,position:[worldPosition.x,worldPosition.y,worldPosition.z],lead:[lead.x,lead.y,lead.z],pending:pendingTiles+processingTiles,suspended:!viewStreaming.allowPrefetch});
+   }
+   if(viewer.resolutionScale)adaptiveQuality.update({viewer,tileset,key:settings.quality,now,frameMs:frameRate?1000/frameRate:16.7,moving:viewStreaming.cameraMoving||orbitTransition.active||status==='running'&&!paused&&!inputHover&&(Math.hypot(flight.vx,flight.vy,flight.vz)>.1||Math.abs(controls.yaw)>.1)});
+  }
+
  if(now-lastHud>=100){lastHud=now;hud();}
  }catch(error){console.error('训练更新失败',error);fail('训练更新失败：'+error.message+'。点击开始按钮重新载入。');}
 }
@@ -350,7 +436,7 @@ for(const key of ['source','deadzone','dropButton','pauseButton','model','wind',
  if((key==='dropButton'&&Number($(key).value)===settings.pauseButton)||(key==='pauseButton'&&Number($(key).value)===settings.dropButton)){$(key).value=settings[key];$('calibrationStatus').textContent='投递与暂停不能绑定同一个按键。';return;}
  const ranges={deadzone:[.01,.4],dropButton:[0,31],pauseButton:[0,31],modelHeading:[-180,180],gimbalSpeed:[5,90],gimbalAxis:[0,15]};
  settings[key]=ranges[key]?clamp(Number($(key).value)||0,...ranges[key]):$(key).value;$(key).value=settings[key];
- if(key==='model'&&drone)drone.model.uri=`/assets/Drone/${settings.model}.glb`;
+ if(key==='model'&&drone)refreshDroneModel();
  if(key==='source'){keys.clear();previousDrop=false;lastInput=false;bridge={connected:false};}
  save();
 });
@@ -391,14 +477,16 @@ $('calibrate').onclick=()=>{let hw;if(settings.source==='bridge'&&bridge.connect
 $('resetMapping').onclick=()=>{settings.channels=defaults().channels;settings.deadzone=.08;buildSettings();save();};
 $('startBtn').onclick=start;$('restartBtn').onclick=start;$('againBtn').onclick=start;$('resultClose').onclick=returnToStandby;$('pauseBtn').onclick=togglePause;
 $('result').addEventListener('cancel',e=>{e.preventDefault();returnToStandby();});
-$('resetGimbal').onclick=()=>{gimbal.reset();updateCamera();hud();};
-function cycleCamera(){overview=false;cameraMode=(cameraMode+1)%3;toast(['第三人称跟随','战术俯视','机头视角'][cameraMode]);updateCamera();}
+$('resetGimbal').onclick=()=>{viewStreaming.notify(performance.now());gimbal.reset();updateCamera();hud();};
+function cycleCamera(){viewStreaming.notify(performance.now());overview=false;cameraMode=(cameraMode+1)%3;toast(['第三人称跟随','战术俯视','机头视角'][cameraMode]);updateCamera();}
 $('cameraBtn').onclick=cycleCamera;
 $('dropBtn').onclick=requestDelivery;
+$('tutorialBtn').onclick=()=>{flightGuide.replay();hud();};
+$('skipGuideBtn').onclick=()=>{flightGuide.skip();hud();};
 window.addEventListener('keydown',e=>{
  if(e.target.matches('input,select,textarea')||$('settings').open||$('result').open)return;
  if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space','PageUp','PageDown'].includes(e.code))e.preventDefault();
- keys.add(e.code);if(e.repeat)return;if(e.code==='KeyP')togglePause();if(e.code==='KeyV')cycleCamera();if(e.code==='KeyR')start();
+ keys.add(e.code);if(e.repeat)return;if(e.code==='KeyP')togglePause();if(e.code==='KeyV')cycleCamera();if(e.code==='KeyR')start();if(e.code==='Enter'&&status==='ready')start();
 });
 window.addEventListener('keyup',e=>keys.delete(e.code));window.addEventListener('blur',()=>{keys.clear();dropHeld=false;pause('窗口失去焦点，任务自动暂停。返回后按 P 继续。');});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pause('页面已隐藏，任务自动暂停。');});

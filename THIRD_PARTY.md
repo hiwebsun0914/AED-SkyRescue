@@ -24,3 +24,14 @@ Extended RC button protocol facts (command 06/27, 58-byte response, bitmask at b
 The local implementation was independently extended and verified on the user's RC-N1C. No upstream application or executable is bundled.
 
 School logo: user-supplied original file D:\大三下\学生会工作\白色logo.png (copied unchanged).
+
+Earth imagery: bundled Cesium Natural Earth II tiles provide the offline base.
+Online imagery uses Esri World Imagery via
+https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer .
+Cesium's ArcGIS provider retains service attribution in its credit UI.
+Online tiles are requested at runtime and are not redistributed in the source ZIP.
+
+Optional offline GLB build tools: glTF Transform 4.5.1 (MIT,
+https://gltf-transform.dev/) and draco3dgltf 1.5.9 (Apache-2.0,
+https://github.com/google/draco). Generated derivatives preserve triangles and
+active animations; original user-supplied models remain in place.

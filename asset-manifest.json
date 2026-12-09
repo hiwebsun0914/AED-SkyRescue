@@ -2,6 +2,1522 @@
   "description": "External files excluded from the source release; paths relative to project root. Sizes are copy checks, not cryptographic hashes.",
   "files": [
     {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_0.json",
+      "bytes": 67428
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_1.json",
+      "bytes": 67313
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_10.json",
+      "bytes": 65984
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_11.json",
+      "bytes": 65007
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_12.json",
+      "bytes": 64663
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_13.json",
+      "bytes": 65854
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_14.json",
+      "bytes": 65547
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_15.json",
+      "bytes": 65709
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_16.json",
+      "bytes": 66030
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_17.json",
+      "bytes": 65622
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_18.json",
+      "bytes": 65310
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_19.json",
+      "bytes": 65537
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_2.json",
+      "bytes": 67802
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_20.json",
+      "bytes": 65328
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_21.json",
+      "bytes": 64843
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_22.json",
+      "bytes": 64977
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_23.json",
+      "bytes": 66084
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_24.json",
+      "bytes": 64894
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_25.json",
+      "bytes": 64953
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_26.json",
+      "bytes": 65311
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_27.json",
+      "bytes": 27595
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_3.json",
+      "bytes": 66400
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_4.json",
+      "bytes": 65900
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_5.json",
+      "bytes": 65378
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_6.json",
+      "bytes": 65596
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_7.json",
+      "bytes": 67099
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_8.json",
+      "bytes": 66931
+    },
+    {
+      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_9.json",
+      "bytes": 66857
+    },
+    {
+      "path": "public/Cesium/Assets/Images/bing_maps_credit.png",
+      "bytes": 18831
+    },
+    {
+      "path": "public/Cesium/Assets/Images/cesium_credit.png",
+      "bytes": 4242
+    },
+    {
+      "path": "public/Cesium/Assets/Images/google_earth_credit.png",
+      "bytes": 7703
+    },
+    {
+      "path": "public/Cesium/Assets/Images/ion-credit.png",
+      "bytes": 6028
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/LensFlare/DirtMask.jpg",
+      "bytes": 113718
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/LensFlare/StarBurst.jpg",
+      "bytes": 195728
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/0/0/0.jpg",
+      "bytes": 12067
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/0/1/0.jpg",
+      "bytes": 14055
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/0/0.jpg",
+      "bytes": 7278
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/0/1.jpg",
+      "bytes": 11399
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/1/0.jpg",
+      "bytes": 10652
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/1/1.jpg",
+      "bytes": 13142
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/2/0.jpg",
+      "bytes": 9643
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/2/1.jpg",
+      "bytes": 15312
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/3/0.jpg",
+      "bytes": 10532
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/3/1.jpg",
+      "bytes": 13262
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/0/0.jpg",
+      "bytes": 8157
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/0/1.jpg",
+      "bytes": 9307
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/0/2.jpg",
+      "bytes": 7891
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/0/3.jpg",
+      "bytes": 10341
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/1/0.jpg",
+      "bytes": 7852
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/1/1.jpg",
+      "bytes": 6850
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/1/2.jpg",
+      "bytes": 11581
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/1/3.jpg",
+      "bytes": 15862
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/2/0.jpg",
+      "bytes": 10657
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/2/1.jpg",
+      "bytes": 12456
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/2/2.jpg",
+      "bytes": 12262
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/2/3.jpg",
+      "bytes": 14940
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/3/0.jpg",
+      "bytes": 9531
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/3/1.jpg",
+      "bytes": 10234
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/3/2.jpg",
+      "bytes": 11678
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/3/3.jpg",
+      "bytes": 10754
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/4/0.jpg",
+      "bytes": 8474
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/4/1.jpg",
+      "bytes": 12265
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/4/2.jpg",
+      "bytes": 16477
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/4/3.jpg",
+      "bytes": 11888
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/5/0.jpg",
+      "bytes": 7540
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/5/1.jpg",
+      "bytes": 10274
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/5/2.jpg",
+      "bytes": 16112
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/5/3.jpg",
+      "bytes": 11877
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/6/0.jpg",
+      "bytes": 6636
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/6/1.jpg",
+      "bytes": 11564
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/6/2.jpg",
+      "bytes": 16411
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/6/3.jpg",
+      "bytes": 12756
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/7/0.jpg",
+      "bytes": 9032
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/7/1.jpg",
+      "bytes": 12957
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/7/2.jpg",
+      "bytes": 11362
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/7/3.jpg",
+      "bytes": 11859
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/NaturalEarthII/tilemapresource.xml",
+      "bytes": 794
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/SkyBox/tycho2t3_80_mx.jpg",
+      "bytes": 118775
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/SkyBox/tycho2t3_80_my.jpg",
+      "bytes": 152501
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/SkyBox/tycho2t3_80_mz.jpg",
+      "bytes": 167980
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/SkyBox/tycho2t3_80_px.jpg",
+      "bytes": 122746
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/SkyBox/tycho2t3_80_py.jpg",
+      "bytes": 152999
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/SkyBox/tycho2t3_80_pz.jpg",
+      "bytes": 152537
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/airfield.png",
+      "bytes": 1188
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/airport.png",
+      "bytes": 1554
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/alcohol-shop.png",
+      "bytes": 1293
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/america-football.png",
+      "bytes": 2595
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/art-gallery.png",
+      "bytes": 3159
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/bakery.png",
+      "bytes": 2714
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/bank.png",
+      "bytes": 936
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/bar.png",
+      "bytes": 1435
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/baseball.png",
+      "bytes": 1838
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/basketball.png",
+      "bytes": 1318
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/beer.png",
+      "bytes": 1403
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/bicycle.png",
+      "bytes": 3989
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/building.png",
+      "bytes": 1765
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/bus.png",
+      "bytes": 998
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/cafe.png",
+      "bytes": 1518
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/camera.png",
+      "bytes": 1976
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/campsite.png",
+      "bytes": 2411
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/car.png",
+      "bytes": 1498
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/cemetery.png",
+      "bytes": 967
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/cesium.png",
+      "bytes": 3610
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/chemist.png",
+      "bytes": 1603
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/cinema.png",
+      "bytes": 1492
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/circle-stroked.png",
+      "bytes": 2126
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/circle.png",
+      "bytes": 1459
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/city.png",
+      "bytes": 788
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/clothing-store.png",
+      "bytes": 2037
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/college.png",
+      "bytes": 2502
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/commercial.png",
+      "bytes": 1002
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/cricket.png",
+      "bytes": 1677
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/cross.png",
+      "bytes": 1888
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/dam.png",
+      "bytes": 1703
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/danger.png",
+      "bytes": 2429
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/disability.png",
+      "bytes": 3437
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/dog-park.png",
+      "bytes": 3146
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/embassy.png",
+      "bytes": 1680
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/emergency-telephone.png",
+      "bytes": 1533
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/entrance.png",
+      "bytes": 1307
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/farm.png",
+      "bytes": 1686
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/fast-food.png",
+      "bytes": 2019
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/ferry.png",
+      "bytes": 2879
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/fire-station.png",
+      "bytes": 2228
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/fuel.png",
+      "bytes": 1741
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/garden.png",
+      "bytes": 2057
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/gift.png",
+      "bytes": 1606
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/golf.png",
+      "bytes": 1999
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/grocery.png",
+      "bytes": 1425
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/hairdresser.png",
+      "bytes": 3301
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/harbor.png",
+      "bytes": 2048
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/heart.png",
+      "bytes": 1745
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/heliport.png",
+      "bytes": 2059
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/hospital.png",
+      "bytes": 909
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/ice-cream.png",
+      "bytes": 1602
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/industrial.png",
+      "bytes": 1092
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/land-use.png",
+      "bytes": 1773
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/laundry.png",
+      "bytes": 2407
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/library.png",
+      "bytes": 1355
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/lighthouse.png",
+      "bytes": 1944
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/lodging.png",
+      "bytes": 1362
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/logging.png",
+      "bytes": 1378
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/london-underground.png",
+      "bytes": 2979
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/marker-stroked.png",
+      "bytes": 3414
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/marker.png",
+      "bytes": 2448
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/minefield.png",
+      "bytes": 1907
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/mobilephone.png",
+      "bytes": 1474
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/monument.png",
+      "bytes": 1376
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/museum.png",
+      "bytes": 2578
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/music.png",
+      "bytes": 1371
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/oil-well.png",
+      "bytes": 3357
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/park.png",
+      "bytes": 2059
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/park2.png",
+      "bytes": 2284
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/parking-garage.png",
+      "bytes": 1563
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/parking.png",
+      "bytes": 1250
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/pharmacy.png",
+      "bytes": 2258
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/pitch.png",
+      "bytes": 3288
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/place-of-worship.png",
+      "bytes": 1111
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/playground.png",
+      "bytes": 3856
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/police.png",
+      "bytes": 2194
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/polling-place.png",
+      "bytes": 1772
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/post.png",
+      "bytes": 1273
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/prison.png",
+      "bytes": 1371
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/rail-above.png",
+      "bytes": 2071
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/rail-light.png",
+      "bytes": 2816
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/rail-metro.png",
+      "bytes": 2249
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/rail-underground.png",
+      "bytes": 1996
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/rail.png",
+      "bytes": 2073
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/religious-christian.png",
+      "bytes": 948
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/religious-jewish.png",
+      "bytes": 2384
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/religious-muslim.png",
+      "bytes": 3925
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/restaurant.png",
+      "bytes": 2499
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/roadblock.png",
+      "bytes": 1312
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/rocket.png",
+      "bytes": 1653
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/school.png",
+      "bytes": 3838
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/scooter.png",
+      "bytes": 2942
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/shop.png",
+      "bytes": 1544
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/skiing.png",
+      "bytes": 3345
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/slaughterhouse.png",
+      "bytes": 2270
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/soccer.png",
+      "bytes": 2420
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/square-stroked.png",
+      "bytes": 650
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/square.png",
+      "bytes": 582
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/star-stroked.png",
+      "bytes": 3460
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/star.png",
+      "bytes": 2703
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/suitcase.png",
+      "bytes": 1129
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/swimming.png",
+      "bytes": 2106
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/telephone.png",
+      "bytes": 1702
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/tennis.png",
+      "bytes": 1658
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/theatre.png",
+      "bytes": 3233
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/toilets.png",
+      "bytes": 2917
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/town-hall.png",
+      "bytes": 2005
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/town.png",
+      "bytes": 1125
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/triangle-stroked.png",
+      "bytes": 2837
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/triangle.png",
+      "bytes": 2137
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/village.png",
+      "bytes": 2145
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/warehouse.png",
+      "bytes": 1908
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/waste-basket.png",
+      "bytes": 1917
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/water.png",
+      "bytes": 2411
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/wetland.png",
+      "bytes": 2151
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/maki/zoo.png",
+      "bytes": 2681
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/moonSmall.jpg",
+      "bytes": 18196
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/pin.svg",
+      "bytes": 348
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/waterNormals.jpg",
+      "bytes": 294196
+    },
+    {
+      "path": "public/Cesium/Assets/Textures/waterNormalsSmall.jpg",
+      "bytes": 34121
+    },
+    {
+      "path": "public/Cesium/Assets/approximateTerrainHeights.json",
+      "bytes": 274092
+    },
+    {
+      "path": "public/Cesium/Cesium.d.ts",
+      "bytes": 2113801
+    },
+    {
+      "path": "public/Cesium/Cesium.js",
+      "bytes": 4042536
+    },
+    {
+      "path": "public/Cesium/Scene/ModelExperimental/CustomShaderGuide/README.md",
+      "bytes": 14180
+    },
+    {
+      "path": "public/Cesium/ThirdParty/Workers/basis_transcoder.js",
+      "bytes": 33844
+    },
+    {
+      "path": "public/Cesium/ThirdParty/Workers/draco_decoder_nodejs.js",
+      "bytes": 58955
+    },
+    {
+      "path": "public/Cesium/ThirdParty/Workers/pako_deflate.min.js",
+      "bytes": 27275
+    },
+    {
+      "path": "public/Cesium/ThirdParty/Workers/pako_inflate.min.js",
+      "bytes": 22634
+    },
+    {
+      "path": "public/Cesium/ThirdParty/Workers/z-worker-pako.js",
+      "bytes": 13317
+    },
+    {
+      "path": "public/Cesium/ThirdParty/basis_transcoder.wasm",
+      "bytes": 500839
+    },
+    {
+      "path": "public/Cesium/ThirdParty/draco_decoder.wasm",
+      "bytes": 285271
+    },
+    {
+      "path": "public/Cesium/ThirdParty/google-earth-dbroot-parser.js",
+      "bytes": 207427
+    },
+    {
+      "path": "public/Cesium/Widgets/Animation/Animation.css",
+      "bytes": 2319
+    },
+    {
+      "path": "public/Cesium/Widgets/Animation/lighter.css",
+      "bytes": 1679
+    },
+    {
+      "path": "public/Cesium/Widgets/BaseLayerPicker/BaseLayerPicker.css",
+      "bytes": 2072
+    },
+    {
+      "path": "public/Cesium/Widgets/BaseLayerPicker/lighter.css",
+      "bytes": 598
+    },
+    {
+      "path": "public/Cesium/Widgets/Cesium3DTilesInspector/Cesium3DTilesInspector.css",
+      "bytes": 1908
+    },
+    {
+      "path": "public/Cesium/Widgets/CesiumInspector/CesiumInspector.css",
+      "bytes": 2190
+    },
+    {
+      "path": "public/Cesium/Widgets/CesiumWidget/CesiumWidget.css",
+      "bytes": 1840
+    },
+    {
+      "path": "public/Cesium/Widgets/CesiumWidget/lighter.css",
+      "bytes": 263
+    },
+    {
+      "path": "public/Cesium/Widgets/FullscreenButton/FullscreenButton.css",
+      "bytes": 101
+    },
+    {
+      "path": "public/Cesium/Widgets/Geocoder/Geocoder.css",
+      "bytes": 1517
+    },
+    {
+      "path": "public/Cesium/Widgets/Geocoder/lighter.css",
+      "bytes": 391
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/bingAerial.png",
+      "bytes": 9943
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/bingAerialLabels.png",
+      "bytes": 10374
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/bingRoads.png",
+      "bytes": 8076
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/blueMarble.png",
+      "bytes": 7403
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/earthAtNight.png",
+      "bytes": 5836
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/esriNationalGeographic.png",
+      "bytes": 11555
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/esriWorldImagery.png",
+      "bytes": 11575
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/esriWorldStreetMap.png",
+      "bytes": 8501
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/mapQuestOpenStreetMap.png",
+      "bytes": 11342
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/mapboxSatellite.png",
+      "bytes": 9242
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/mapboxStreets.png",
+      "bytes": 7270
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/mapboxTerrain.png",
+      "bytes": 8300
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/naturalEarthII.png",
+      "bytes": 7491
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/openStreetMap.png",
+      "bytes": 2663
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/sentinel-2.png",
+      "bytes": 10086
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/stamenToner.png",
+      "bytes": 4119
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/ImageryProviders/stamenWatercolor.png",
+      "bytes": 10806
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/NavigationHelp/Mouse.svg",
+      "bytes": 5706
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/NavigationHelp/MouseLeft.svg",
+      "bytes": 5656
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/NavigationHelp/MouseMiddle.svg",
+      "bytes": 5654
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/NavigationHelp/MouseRight.svg",
+      "bytes": 5647
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/NavigationHelp/Touch.svg",
+      "bytes": 3565
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/NavigationHelp/TouchDrag.svg",
+      "bytes": 6416
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/NavigationHelp/TouchRotate.svg",
+      "bytes": 5701
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/NavigationHelp/TouchTilt.svg",
+      "bytes": 5996
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/NavigationHelp/TouchZoom.svg",
+      "bytes": 5555
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/TerrainProviders/CesiumWorldTerrain.png",
+      "bytes": 10080
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/TerrainProviders/Ellipsoid.png",
+      "bytes": 6173
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/TimelineIcons.png",
+      "bytes": 781
+    },
+    {
+      "path": "public/Cesium/Widgets/Images/info-loading.gif",
+      "bytes": 723
+    },
+    {
+      "path": "public/Cesium/Widgets/InfoBox/InfoBox.css",
+      "bytes": 1530
+    },
+    {
+      "path": "public/Cesium/Widgets/InfoBox/InfoBoxDescription.css",
+      "bytes": 3038
+    },
+    {
+      "path": "public/Cesium/Widgets/NavigationHelpButton/NavigationHelpButton.css",
+      "bytes": 1680
+    },
+    {
+      "path": "public/Cesium/Widgets/NavigationHelpButton/lighter.css",
+      "bytes": 863
+    },
+    {
+      "path": "public/Cesium/Widgets/PerformanceWatchdog/PerformanceWatchdog.css",
+      "bytes": 250
+    },
+    {
+      "path": "public/Cesium/Widgets/ProjectionPicker/ProjectionPicker.css",
+      "bytes": 1034
+    },
+    {
+      "path": "public/Cesium/Widgets/SceneModePicker/SceneModePicker.css",
+      "bytes": 1565
+    },
+    {
+      "path": "public/Cesium/Widgets/SelectionIndicator/SelectionIndicator.css",
+      "bytes": 332
+    },
+    {
+      "path": "public/Cesium/Widgets/Timeline/Timeline.css",
+      "bytes": 1333
+    },
+    {
+      "path": "public/Cesium/Widgets/Timeline/lighter.css",
+      "bytes": 325
+    },
+    {
+      "path": "public/Cesium/Widgets/VRButton/VRButton.css",
+      "bytes": 93
+    },
+    {
+      "path": "public/Cesium/Widgets/Viewer/Viewer.css",
+      "bytes": 1355
+    },
+    {
+      "path": "public/Cesium/Widgets/lighter.css",
+      "bytes": 4997
+    },
+    {
+      "path": "public/Cesium/Widgets/lighterShared.css",
+      "bytes": 878
+    },
+    {
+      "path": "public/Cesium/Widgets/shared.css",
+      "bytes": 1575
+    },
+    {
+      "path": "public/Cesium/Widgets/widgets.css",
+      "bytes": 22691
+    },
+    {
+      "path": "public/Cesium/Workers/ArcType-98ec98bf.js",
+      "bytes": 111
+    },
+    {
+      "path": "public/Cesium/Workers/AttributeCompression-af389d04.js",
+      "bytes": 3436
+    },
+    {
+      "path": "public/Cesium/Workers/AxisAlignedBoundingBox-07c6b7f2.js",
+      "bytes": 1999
+    },
+    {
+      "path": "public/Cesium/Workers/BoundingRectangle-218a9c7b.js",
+      "bytes": 2249
+    },
+    {
+      "path": "public/Cesium/Workers/BoxGeometry-bdb0d59d.js",
+      "bytes": 7532
+    },
+    {
+      "path": "public/Cesium/Workers/Color-1ab5c5c7.js",
+      "bytes": 15188
+    },
+    {
+      "path": "public/Cesium/Workers/ComponentDatatype-93750d1a.js",
+      "bytes": 8455
+    },
+    {
+      "path": "public/Cesium/Workers/CoplanarPolygonGeometryLibrary-551fa870.js",
+      "bytes": 1465
+    },
+    {
+      "path": "public/Cesium/Workers/CorridorGeometryLibrary-c1e6611d.js",
+      "bytes": 5194
+    },
+    {
+      "path": "public/Cesium/Workers/CylinderGeometry-34e307a4.js",
+      "bytes": 4808
+    },
+    {
+      "path": "public/Cesium/Workers/CylinderGeometryLibrary-dc0b434b.js",
+      "bytes": 481
+    },
+    {
+      "path": "public/Cesium/Workers/EllipseGeometry-dc5ed710.js",
+      "bytes": 15345
+    },
+    {
+      "path": "public/Cesium/Workers/EllipseGeometryLibrary-962723df.js",
+      "bytes": 2914
+    },
+    {
+      "path": "public/Cesium/Workers/EllipseOutlineGeometry-247f65c5.js",
+      "bytes": 5540
+    },
+    {
+      "path": "public/Cesium/Workers/EllipsoidGeodesic-dd8f2afb.js",
+      "bytes": 3848
+    },
+    {
+      "path": "public/Cesium/Workers/EllipsoidGeometry-9a4ae869.js",
+      "bytes": 7091
+    },
+    {
+      "path": "public/Cesium/Workers/EllipsoidOutlineGeometry-44f0c12f.js",
+      "bytes": 4803
+    },
+    {
+      "path": "public/Cesium/Workers/EllipsoidRhumbLine-30c47ff4.js",
+      "bytes": 6373
+    },
+    {
+      "path": "public/Cesium/Workers/EllipsoidTangentPlane-eecce7e8.js",
+      "bytes": 2996
+    },
+    {
+      "path": "public/Cesium/Workers/EncodedCartesian3-f286cedc.js",
+      "bytes": 796
+    },
+    {
+      "path": "public/Cesium/Workers/FrustumGeometry-eb154eb0.js",
+      "bytes": 19390
+    },
+    {
+      "path": "public/Cesium/Workers/GeometryAttribute-43536dc0.js",
+      "bytes": 3047
+    },
+    {
+      "path": "public/Cesium/Workers/GeometryAttributes-7827a6c2.js",
+      "bytes": 280
+    },
+    {
+      "path": "public/Cesium/Workers/GeometryInstance-47b34185.js",
+      "bytes": 475
+    },
+    {
+      "path": "public/Cesium/Workers/GeometryOffsetAttribute-1772960d.js",
+      "bytes": 413
+    },
+    {
+      "path": "public/Cesium/Workers/GeometryPipeline-b1a36b18.js",
+      "bytes": 30009
+    },
+    {
+      "path": "public/Cesium/Workers/IndexDatatype-b7d979a6.js",
+      "bytes": 1045
+    },
+    {
+      "path": "public/Cesium/Workers/IntersectionTests-96a04219.js",
+      "bytes": 13099
+    },
+    {
+      "path": "public/Cesium/Workers/Matrix2-9aa31791.js",
+      "bytes": 55294
+    },
+    {
+      "path": "public/Cesium/Workers/OrientedBoundingBox-4b932f63.js",
+      "bytes": 9510
+    },
+    {
+      "path": "public/Cesium/Workers/Plane-318d6937.js",
+      "bytes": 1618
+    },
+    {
+      "path": "public/Cesium/Workers/PolygonGeometryLibrary-db856445.js",
+      "bytes": 8353
+    },
+    {
+      "path": "public/Cesium/Workers/PolygonPipeline-da7fc5ca.js",
+      "bytes": 11316
+    },
+    {
+      "path": "public/Cesium/Workers/PolylinePipeline-64021a2e.js",
+      "bytes": 5245
+    },
+    {
+      "path": "public/Cesium/Workers/PolylineVolumeGeometryLibrary-06826ae8.js",
+      "bytes": 7446
+    },
+    {
+      "path": "public/Cesium/Workers/PrimitivePipeline-40f9db75.js",
+      "bytes": 9896
+    },
+    {
+      "path": "public/Cesium/Workers/RectangleGeometryLibrary-d589ac1e.js",
+      "bytes": 2385
+    },
+    {
+      "path": "public/Cesium/Workers/RuntimeError-346a3079.js",
+      "bytes": 2479
+    },
+    {
+      "path": "public/Cesium/Workers/TerrainEncoding-ba779f11.js",
+      "bytes": 10595
+    },
+    {
+      "path": "public/Cesium/Workers/Transforms-d13cc04e.js",
+      "bytes": 119492
+    },
+    {
+      "path": "public/Cesium/Workers/VertexFormat-71718faa.js",
+      "bytes": 1432
+    },
+    {
+      "path": "public/Cesium/Workers/WallGeometryLibrary-d3b18e7c.js",
+      "bytes": 1977
+    },
+    {
+      "path": "public/Cesium/Workers/WebGLConstants-1c8239cc.js",
+      "bytes": 13456
+    },
+    {
+      "path": "public/Cesium/Workers/WebMercatorProjection-58801a11.js",
+      "bytes": 1201
+    },
+    {
+      "path": "public/Cesium/Workers/arrayRemoveDuplicates-18786327.js",
+      "bytes": 588
+    },
+    {
+      "path": "public/Cesium/Workers/cesiumWorkerBootstrapper.js",
+      "bytes": 17508
+    },
+    {
+      "path": "public/Cesium/Workers/combine-83860057.js",
+      "bytes": 394
+    },
+    {
+      "path": "public/Cesium/Workers/combineGeometry.js",
+      "bytes": 762
+    },
+    {
+      "path": "public/Cesium/Workers/createBoxGeometry.js",
+      "bytes": 487
+    },
+    {
+      "path": "public/Cesium/Workers/createBoxOutlineGeometry.js",
+      "bytes": 2919
+    },
+    {
+      "path": "public/Cesium/Workers/createCircleGeometry.js",
+      "bytes": 2963
+    },
+    {
+      "path": "public/Cesium/Workers/createCircleOutlineGeometry.js",
+      "bytes": 2073
+    },
+    {
+      "path": "public/Cesium/Workers/createCoplanarPolygonGeometry.js",
+      "bytes": 6258
+    },
+    {
+      "path": "public/Cesium/Workers/createCoplanarPolygonOutlineGeometry.js",
+      "bytes": 2736
+    },
+    {
+      "path": "public/Cesium/Workers/createCorridorGeometry.js",
+      "bytes": 16747
+    },
+    {
+      "path": "public/Cesium/Workers/createCorridorOutlineGeometry.js",
+      "bytes": 7315
+    },
+    {
+      "path": "public/Cesium/Workers/createCylinderGeometry.js",
+      "bytes": 570
+    },
+    {
+      "path": "public/Cesium/Workers/createCylinderOutlineGeometry.js",
+      "bytes": 2740
+    },
+    {
+      "path": "public/Cesium/Workers/createEllipseGeometry.js",
+      "bytes": 838
+    },
+    {
+      "path": "public/Cesium/Workers/createEllipseOutlineGeometry.js",
+      "bytes": 644
+    },
+    {
+      "path": "public/Cesium/Workers/createEllipsoidGeometry.js",
+      "bytes": 534
+    },
+    {
+      "path": "public/Cesium/Workers/createEllipsoidOutlineGeometry.js",
+      "bytes": 534
+    },
+    {
+      "path": "public/Cesium/Workers/createFrustumGeometry.js",
+      "bytes": 481
+    },
+    {
+      "path": "public/Cesium/Workers/createFrustumOutlineGeometry.js",
+      "bytes": 2845
+    },
+    {
+      "path": "public/Cesium/Workers/createGeometry.js",
+      "bytes": 1014
+    },
+    {
+      "path": "public/Cesium/Workers/createGroundPolylineGeometry.js",
+      "bytes": 18391
+    },
+    {
+      "path": "public/Cesium/Workers/createPlaneGeometry.js",
+      "bytes": 2484
+    },
+    {
+      "path": "public/Cesium/Workers/createPlaneOutlineGeometry.js",
+      "bytes": 1131
+    },
+    {
+      "path": "public/Cesium/Workers/createPolygonGeometry.js",
+      "bytes": 15309
+    },
+    {
+      "path": "public/Cesium/Workers/createPolygonOutlineGeometry.js",
+      "bytes": 7383
+    },
+    {
+      "path": "public/Cesium/Workers/createPolylineGeometry.js",
+      "bytes": 6558
+    },
+    {
+      "path": "public/Cesium/Workers/createPolylineVolumeGeometry.js",
+      "bytes": 5099
+    },
+    {
+      "path": "public/Cesium/Workers/createPolylineVolumeOutlineGeometry.js",
+      "bytes": 3575
+    },
+    {
+      "path": "public/Cesium/Workers/createRectangleGeometry.js",
+      "bytes": 15803
+    },
+    {
+      "path": "public/Cesium/Workers/createRectangleOutlineGeometry.js",
+      "bytes": 5827
+    },
+    {
+      "path": "public/Cesium/Workers/createSimplePolylineGeometry.js",
+      "bytes": 5260
+    },
+    {
+      "path": "public/Cesium/Workers/createSphereGeometry.js",
+      "bytes": 1487
+    },
+    {
+      "path": "public/Cesium/Workers/createSphereOutlineGeometry.js",
+      "bytes": 1473
+    },
+    {
+      "path": "public/Cesium/Workers/createTaskProcessorWorker.js",
+      "bytes": 813
+    },
+    {
+      "path": "public/Cesium/Workers/createVectorTileClampedPolylines.js",
+      "bytes": 5739
+    },
+    {
+      "path": "public/Cesium/Workers/createVectorTileGeometries.js",
+      "bytes": 5306
+    },
+    {
+      "path": "public/Cesium/Workers/createVectorTilePoints.js",
+      "bytes": 1058
+    },
+    {
+      "path": "public/Cesium/Workers/createVectorTilePolygons.js",
+      "bytes": 4937
+    },
+    {
+      "path": "public/Cesium/Workers/createVectorTilePolylines.js",
+      "bytes": 3000
+    },
+    {
+      "path": "public/Cesium/Workers/createVerticesFromGoogleEarthEnterpriseBuffer.js",
+      "bytes": 7497
+    },
+    {
+      "path": "public/Cesium/Workers/createVerticesFromHeightmap.js",
+      "bytes": 26819
+    },
+    {
+      "path": "public/Cesium/Workers/createVerticesFromQuantizedTerrainMesh.js",
+      "bytes": 8081
+    },
+    {
+      "path": "public/Cesium/Workers/createWallGeometry.js",
+      "bytes": 5952
+    },
+    {
+      "path": "public/Cesium/Workers/createWallOutlineGeometry.js",
+      "bytes": 3842
+    },
+    {
+      "path": "public/Cesium/Workers/decodeDraco.js",
+      "bytes": 4278
+    },
+    {
+      "path": "public/Cesium/Workers/decodeGoogleEarthEnterprisePacket.js",
+      "bytes": 24502
+    },
+    {
+      "path": "public/Cesium/Workers/transcodeKTX2.js",
+      "bytes": 25094
+    },
+    {
+      "path": "public/Cesium/Workers/transferTypedArrayTest.js",
+      "bytes": 170
+    },
+    {
+      "path": "public/Cesium/Workers/upsampleQuantizedTerrainMesh.js",
+      "bytes": 8385
+    },
+    {
+      "path": "public/Cesium/Workers/when-4bbc8319.js",
+      "bytes": 3773
+    },
+    {
+      "path": "public/assets/Drone/DJI_M300.glb",
+      "bytes": 5441480
+    },
+    {
+      "path": "public/assets/Drone/Dji_M3E.glb",
+      "bytes": 25428256
+    },
+    {
+      "path": "public/assets/Drone/Normal_Drone.glb",
+      "bytes": 1773860
+    },
+    {
+      "path": "public/assets/Drone/Normal_MannedDrone.glb",
+      "bytes": 11187256
+    },
+    {
+      "path": "public/assets/Drone/XP_MannedDrone.glb",
+      "bytes": 19120240
+    },
+    {
+      "path": "public/assets/Drone/optimized/DJI_M300.glb",
+      "bytes": 40776000
+    },
+    {
+      "path": "public/assets/Drone/optimized/Dji_M3E.glb",
+      "bytes": 15228724
+    },
+    {
+      "path": "public/assets/Drone/optimized/Normal_Drone.glb",
+      "bytes": 288724
+    },
+    {
+      "path": "public/assets/Drone/optimized/Normal_MannedDrone.glb",
+      "bytes": 16122636
+    },
+    {
+      "path": "public/assets/Drone/optimized/XP_MannedDrone.glb",
+      "bytes": 4427764
+    },
+    {
+      "path": "public/assets/Drone/optimized/build-report.json",
+      "bytes": 3885
+    },
+    {
       "path": "public/assets/models/BlockAAAAB/BlockAAAAB_L13_1.b3dm",
       "bytes": 15369
     },
@@ -39834,1500 +41350,8 @@
       "bytes": 6760
     },
     {
-      "path": "public/assets/Drone/DJI_M300.glb",
-      "bytes": 5441480
-    },
-    {
-      "path": "public/assets/Drone/Dji_M3E.glb",
-      "bytes": 25428256
-    },
-    {
-      "path": "public/assets/Drone/Normal_Drone.glb",
-      "bytes": 1773860
-    },
-    {
-      "path": "public/assets/Drone/Normal_MannedDrone.glb",
-      "bytes": 11187256
-    },
-    {
-      "path": "public/assets/Drone/XP_MannedDrone.glb",
-      "bytes": 19120240
-    },
-    {
       "path": "public/brand/white-logo.png",
       "bytes": 91803
-    },
-    {
-      "path": "public/Cesium/Assets/approximateTerrainHeights.json",
-      "bytes": 274092
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_0.json",
-      "bytes": 67428
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_1.json",
-      "bytes": 67313
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_10.json",
-      "bytes": 65984
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_11.json",
-      "bytes": 65007
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_12.json",
-      "bytes": 64663
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_13.json",
-      "bytes": 65854
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_14.json",
-      "bytes": 65547
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_15.json",
-      "bytes": 65709
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_16.json",
-      "bytes": 66030
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_17.json",
-      "bytes": 65622
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_18.json",
-      "bytes": 65310
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_19.json",
-      "bytes": 65537
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_2.json",
-      "bytes": 67802
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_20.json",
-      "bytes": 65328
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_21.json",
-      "bytes": 64843
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_22.json",
-      "bytes": 64977
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_23.json",
-      "bytes": 66084
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_24.json",
-      "bytes": 64894
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_25.json",
-      "bytes": 64953
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_26.json",
-      "bytes": 65311
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_27.json",
-      "bytes": 27595
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_3.json",
-      "bytes": 66400
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_4.json",
-      "bytes": 65900
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_5.json",
-      "bytes": 65378
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_6.json",
-      "bytes": 65596
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_7.json",
-      "bytes": 67099
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_8.json",
-      "bytes": 66931
-    },
-    {
-      "path": "public/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_9.json",
-      "bytes": 66857
-    },
-    {
-      "path": "public/Cesium/Assets/Images/bing_maps_credit.png",
-      "bytes": 18831
-    },
-    {
-      "path": "public/Cesium/Assets/Images/cesium_credit.png",
-      "bytes": 4242
-    },
-    {
-      "path": "public/Cesium/Assets/Images/google_earth_credit.png",
-      "bytes": 7703
-    },
-    {
-      "path": "public/Cesium/Assets/Images/ion-credit.png",
-      "bytes": 6028
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/LensFlare/DirtMask.jpg",
-      "bytes": 113718
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/LensFlare/StarBurst.jpg",
-      "bytes": 195728
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/airfield.png",
-      "bytes": 1188
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/airport.png",
-      "bytes": 1554
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/alcohol-shop.png",
-      "bytes": 1293
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/america-football.png",
-      "bytes": 2595
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/art-gallery.png",
-      "bytes": 3159
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/bakery.png",
-      "bytes": 2714
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/bank.png",
-      "bytes": 936
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/bar.png",
-      "bytes": 1435
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/baseball.png",
-      "bytes": 1838
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/basketball.png",
-      "bytes": 1318
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/beer.png",
-      "bytes": 1403
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/bicycle.png",
-      "bytes": 3989
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/building.png",
-      "bytes": 1765
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/bus.png",
-      "bytes": 998
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/cafe.png",
-      "bytes": 1518
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/camera.png",
-      "bytes": 1976
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/campsite.png",
-      "bytes": 2411
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/car.png",
-      "bytes": 1498
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/cemetery.png",
-      "bytes": 967
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/cesium.png",
-      "bytes": 3610
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/chemist.png",
-      "bytes": 1603
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/cinema.png",
-      "bytes": 1492
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/circle-stroked.png",
-      "bytes": 2126
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/circle.png",
-      "bytes": 1459
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/city.png",
-      "bytes": 788
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/clothing-store.png",
-      "bytes": 2037
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/college.png",
-      "bytes": 2502
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/commercial.png",
-      "bytes": 1002
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/cricket.png",
-      "bytes": 1677
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/cross.png",
-      "bytes": 1888
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/dam.png",
-      "bytes": 1703
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/danger.png",
-      "bytes": 2429
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/disability.png",
-      "bytes": 3437
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/dog-park.png",
-      "bytes": 3146
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/embassy.png",
-      "bytes": 1680
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/emergency-telephone.png",
-      "bytes": 1533
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/entrance.png",
-      "bytes": 1307
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/farm.png",
-      "bytes": 1686
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/fast-food.png",
-      "bytes": 2019
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/ferry.png",
-      "bytes": 2879
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/fire-station.png",
-      "bytes": 2228
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/fuel.png",
-      "bytes": 1741
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/garden.png",
-      "bytes": 2057
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/gift.png",
-      "bytes": 1606
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/golf.png",
-      "bytes": 1999
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/grocery.png",
-      "bytes": 1425
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/hairdresser.png",
-      "bytes": 3301
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/harbor.png",
-      "bytes": 2048
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/heart.png",
-      "bytes": 1745
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/heliport.png",
-      "bytes": 2059
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/hospital.png",
-      "bytes": 909
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/ice-cream.png",
-      "bytes": 1602
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/industrial.png",
-      "bytes": 1092
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/land-use.png",
-      "bytes": 1773
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/laundry.png",
-      "bytes": 2407
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/library.png",
-      "bytes": 1355
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/lighthouse.png",
-      "bytes": 1944
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/lodging.png",
-      "bytes": 1362
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/logging.png",
-      "bytes": 1378
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/london-underground.png",
-      "bytes": 2979
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/marker-stroked.png",
-      "bytes": 3414
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/marker.png",
-      "bytes": 2448
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/minefield.png",
-      "bytes": 1907
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/mobilephone.png",
-      "bytes": 1474
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/monument.png",
-      "bytes": 1376
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/museum.png",
-      "bytes": 2578
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/music.png",
-      "bytes": 1371
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/oil-well.png",
-      "bytes": 3357
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/park.png",
-      "bytes": 2059
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/park2.png",
-      "bytes": 2284
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/parking-garage.png",
-      "bytes": 1563
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/parking.png",
-      "bytes": 1250
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/pharmacy.png",
-      "bytes": 2258
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/pitch.png",
-      "bytes": 3288
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/place-of-worship.png",
-      "bytes": 1111
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/playground.png",
-      "bytes": 3856
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/police.png",
-      "bytes": 2194
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/polling-place.png",
-      "bytes": 1772
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/post.png",
-      "bytes": 1273
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/prison.png",
-      "bytes": 1371
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/rail-above.png",
-      "bytes": 2071
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/rail-light.png",
-      "bytes": 2816
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/rail-metro.png",
-      "bytes": 2249
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/rail-underground.png",
-      "bytes": 1996
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/rail.png",
-      "bytes": 2073
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/religious-christian.png",
-      "bytes": 948
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/religious-jewish.png",
-      "bytes": 2384
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/religious-muslim.png",
-      "bytes": 3925
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/restaurant.png",
-      "bytes": 2499
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/roadblock.png",
-      "bytes": 1312
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/rocket.png",
-      "bytes": 1653
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/school.png",
-      "bytes": 3838
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/scooter.png",
-      "bytes": 2942
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/shop.png",
-      "bytes": 1544
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/skiing.png",
-      "bytes": 3345
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/slaughterhouse.png",
-      "bytes": 2270
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/soccer.png",
-      "bytes": 2420
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/square-stroked.png",
-      "bytes": 650
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/square.png",
-      "bytes": 582
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/star-stroked.png",
-      "bytes": 3460
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/star.png",
-      "bytes": 2703
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/suitcase.png",
-      "bytes": 1129
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/swimming.png",
-      "bytes": 2106
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/telephone.png",
-      "bytes": 1702
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/tennis.png",
-      "bytes": 1658
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/theatre.png",
-      "bytes": 3233
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/toilets.png",
-      "bytes": 2917
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/town-hall.png",
-      "bytes": 2005
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/town.png",
-      "bytes": 1125
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/triangle-stroked.png",
-      "bytes": 2837
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/triangle.png",
-      "bytes": 2137
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/village.png",
-      "bytes": 2145
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/warehouse.png",
-      "bytes": 1908
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/waste-basket.png",
-      "bytes": 1917
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/water.png",
-      "bytes": 2411
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/wetland.png",
-      "bytes": 2151
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/maki/zoo.png",
-      "bytes": 2681
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/moonSmall.jpg",
-      "bytes": 18196
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/0/0/0.jpg",
-      "bytes": 12067
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/0/1/0.jpg",
-      "bytes": 14055
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/0/0.jpg",
-      "bytes": 7278
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/0/1.jpg",
-      "bytes": 11399
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/1/0.jpg",
-      "bytes": 10652
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/1/1.jpg",
-      "bytes": 13142
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/2/0.jpg",
-      "bytes": 9643
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/2/1.jpg",
-      "bytes": 15312
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/3/0.jpg",
-      "bytes": 10532
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/1/3/1.jpg",
-      "bytes": 13262
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/0/0.jpg",
-      "bytes": 8157
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/0/1.jpg",
-      "bytes": 9307
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/0/2.jpg",
-      "bytes": 7891
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/0/3.jpg",
-      "bytes": 10341
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/1/0.jpg",
-      "bytes": 7852
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/1/1.jpg",
-      "bytes": 6850
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/1/2.jpg",
-      "bytes": 11581
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/1/3.jpg",
-      "bytes": 15862
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/2/0.jpg",
-      "bytes": 10657
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/2/1.jpg",
-      "bytes": 12456
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/2/2.jpg",
-      "bytes": 12262
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/2/3.jpg",
-      "bytes": 14940
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/3/0.jpg",
-      "bytes": 9531
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/3/1.jpg",
-      "bytes": 10234
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/3/2.jpg",
-      "bytes": 11678
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/3/3.jpg",
-      "bytes": 10754
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/4/0.jpg",
-      "bytes": 8474
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/4/1.jpg",
-      "bytes": 12265
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/4/2.jpg",
-      "bytes": 16477
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/4/3.jpg",
-      "bytes": 11888
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/5/0.jpg",
-      "bytes": 7540
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/5/1.jpg",
-      "bytes": 10274
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/5/2.jpg",
-      "bytes": 16112
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/5/3.jpg",
-      "bytes": 11877
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/6/0.jpg",
-      "bytes": 6636
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/6/1.jpg",
-      "bytes": 11564
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/6/2.jpg",
-      "bytes": 16411
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/6/3.jpg",
-      "bytes": 12756
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/7/0.jpg",
-      "bytes": 9032
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/7/1.jpg",
-      "bytes": 12957
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/7/2.jpg",
-      "bytes": 11362
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/2/7/3.jpg",
-      "bytes": 11859
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/NaturalEarthII/tilemapresource.xml",
-      "bytes": 794
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/pin.svg",
-      "bytes": 348
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/SkyBox/tycho2t3_80_mx.jpg",
-      "bytes": 118775
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/SkyBox/tycho2t3_80_my.jpg",
-      "bytes": 152501
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/SkyBox/tycho2t3_80_mz.jpg",
-      "bytes": 167980
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/SkyBox/tycho2t3_80_px.jpg",
-      "bytes": 122746
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/SkyBox/tycho2t3_80_py.jpg",
-      "bytes": 152999
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/SkyBox/tycho2t3_80_pz.jpg",
-      "bytes": 152537
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/waterNormals.jpg",
-      "bytes": 294196
-    },
-    {
-      "path": "public/Cesium/Assets/Textures/waterNormalsSmall.jpg",
-      "bytes": 34121
-    },
-    {
-      "path": "public/Cesium/Cesium.d.ts",
-      "bytes": 2113801
-    },
-    {
-      "path": "public/Cesium/Cesium.js",
-      "bytes": 4042536
-    },
-    {
-      "path": "public/Cesium/Scene/ModelExperimental/CustomShaderGuide/README.md",
-      "bytes": 14180
-    },
-    {
-      "path": "public/Cesium/ThirdParty/basis_transcoder.wasm",
-      "bytes": 500839
-    },
-    {
-      "path": "public/Cesium/ThirdParty/draco_decoder.wasm",
-      "bytes": 285271
-    },
-    {
-      "path": "public/Cesium/ThirdParty/google-earth-dbroot-parser.js",
-      "bytes": 207427
-    },
-    {
-      "path": "public/Cesium/ThirdParty/Workers/basis_transcoder.js",
-      "bytes": 33844
-    },
-    {
-      "path": "public/Cesium/ThirdParty/Workers/draco_decoder_nodejs.js",
-      "bytes": 58955
-    },
-    {
-      "path": "public/Cesium/ThirdParty/Workers/pako_deflate.min.js",
-      "bytes": 27275
-    },
-    {
-      "path": "public/Cesium/ThirdParty/Workers/pako_inflate.min.js",
-      "bytes": 22634
-    },
-    {
-      "path": "public/Cesium/ThirdParty/Workers/z-worker-pako.js",
-      "bytes": 13317
-    },
-    {
-      "path": "public/Cesium/Widgets/Animation/Animation.css",
-      "bytes": 2319
-    },
-    {
-      "path": "public/Cesium/Widgets/Animation/lighter.css",
-      "bytes": 1679
-    },
-    {
-      "path": "public/Cesium/Widgets/BaseLayerPicker/BaseLayerPicker.css",
-      "bytes": 2072
-    },
-    {
-      "path": "public/Cesium/Widgets/BaseLayerPicker/lighter.css",
-      "bytes": 598
-    },
-    {
-      "path": "public/Cesium/Widgets/Cesium3DTilesInspector/Cesium3DTilesInspector.css",
-      "bytes": 1908
-    },
-    {
-      "path": "public/Cesium/Widgets/CesiumInspector/CesiumInspector.css",
-      "bytes": 2190
-    },
-    {
-      "path": "public/Cesium/Widgets/CesiumWidget/CesiumWidget.css",
-      "bytes": 1840
-    },
-    {
-      "path": "public/Cesium/Widgets/CesiumWidget/lighter.css",
-      "bytes": 263
-    },
-    {
-      "path": "public/Cesium/Widgets/FullscreenButton/FullscreenButton.css",
-      "bytes": 101
-    },
-    {
-      "path": "public/Cesium/Widgets/Geocoder/Geocoder.css",
-      "bytes": 1517
-    },
-    {
-      "path": "public/Cesium/Widgets/Geocoder/lighter.css",
-      "bytes": 391
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/bingAerial.png",
-      "bytes": 9943
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/bingAerialLabels.png",
-      "bytes": 10374
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/bingRoads.png",
-      "bytes": 8076
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/blueMarble.png",
-      "bytes": 7403
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/earthAtNight.png",
-      "bytes": 5836
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/esriNationalGeographic.png",
-      "bytes": 11555
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/esriWorldImagery.png",
-      "bytes": 11575
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/esriWorldStreetMap.png",
-      "bytes": 8501
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/mapboxSatellite.png",
-      "bytes": 9242
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/mapboxStreets.png",
-      "bytes": 7270
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/mapboxTerrain.png",
-      "bytes": 8300
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/mapQuestOpenStreetMap.png",
-      "bytes": 11342
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/naturalEarthII.png",
-      "bytes": 7491
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/openStreetMap.png",
-      "bytes": 2663
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/sentinel-2.png",
-      "bytes": 10086
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/stamenToner.png",
-      "bytes": 4119
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/ImageryProviders/stamenWatercolor.png",
-      "bytes": 10806
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/info-loading.gif",
-      "bytes": 723
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/NavigationHelp/Mouse.svg",
-      "bytes": 5706
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/NavigationHelp/MouseLeft.svg",
-      "bytes": 5656
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/NavigationHelp/MouseMiddle.svg",
-      "bytes": 5654
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/NavigationHelp/MouseRight.svg",
-      "bytes": 5647
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/NavigationHelp/Touch.svg",
-      "bytes": 3565
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/NavigationHelp/TouchDrag.svg",
-      "bytes": 6416
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/NavigationHelp/TouchRotate.svg",
-      "bytes": 5701
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/NavigationHelp/TouchTilt.svg",
-      "bytes": 5996
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/NavigationHelp/TouchZoom.svg",
-      "bytes": 5555
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/TerrainProviders/CesiumWorldTerrain.png",
-      "bytes": 10080
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/TerrainProviders/Ellipsoid.png",
-      "bytes": 6173
-    },
-    {
-      "path": "public/Cesium/Widgets/Images/TimelineIcons.png",
-      "bytes": 781
-    },
-    {
-      "path": "public/Cesium/Widgets/InfoBox/InfoBox.css",
-      "bytes": 1530
-    },
-    {
-      "path": "public/Cesium/Widgets/InfoBox/InfoBoxDescription.css",
-      "bytes": 3038
-    },
-    {
-      "path": "public/Cesium/Widgets/lighter.css",
-      "bytes": 4997
-    },
-    {
-      "path": "public/Cesium/Widgets/lighterShared.css",
-      "bytes": 878
-    },
-    {
-      "path": "public/Cesium/Widgets/NavigationHelpButton/lighter.css",
-      "bytes": 863
-    },
-    {
-      "path": "public/Cesium/Widgets/NavigationHelpButton/NavigationHelpButton.css",
-      "bytes": 1680
-    },
-    {
-      "path": "public/Cesium/Widgets/PerformanceWatchdog/PerformanceWatchdog.css",
-      "bytes": 250
-    },
-    {
-      "path": "public/Cesium/Widgets/ProjectionPicker/ProjectionPicker.css",
-      "bytes": 1034
-    },
-    {
-      "path": "public/Cesium/Widgets/SceneModePicker/SceneModePicker.css",
-      "bytes": 1565
-    },
-    {
-      "path": "public/Cesium/Widgets/SelectionIndicator/SelectionIndicator.css",
-      "bytes": 332
-    },
-    {
-      "path": "public/Cesium/Widgets/shared.css",
-      "bytes": 1575
-    },
-    {
-      "path": "public/Cesium/Widgets/Timeline/lighter.css",
-      "bytes": 325
-    },
-    {
-      "path": "public/Cesium/Widgets/Timeline/Timeline.css",
-      "bytes": 1333
-    },
-    {
-      "path": "public/Cesium/Widgets/Viewer/Viewer.css",
-      "bytes": 1355
-    },
-    {
-      "path": "public/Cesium/Widgets/VRButton/VRButton.css",
-      "bytes": 93
-    },
-    {
-      "path": "public/Cesium/Widgets/widgets.css",
-      "bytes": 22691
-    },
-    {
-      "path": "public/Cesium/Workers/ArcType-98ec98bf.js",
-      "bytes": 111
-    },
-    {
-      "path": "public/Cesium/Workers/arrayRemoveDuplicates-18786327.js",
-      "bytes": 588
-    },
-    {
-      "path": "public/Cesium/Workers/AttributeCompression-af389d04.js",
-      "bytes": 3436
-    },
-    {
-      "path": "public/Cesium/Workers/AxisAlignedBoundingBox-07c6b7f2.js",
-      "bytes": 1999
-    },
-    {
-      "path": "public/Cesium/Workers/BoundingRectangle-218a9c7b.js",
-      "bytes": 2249
-    },
-    {
-      "path": "public/Cesium/Workers/BoxGeometry-bdb0d59d.js",
-      "bytes": 7532
-    },
-    {
-      "path": "public/Cesium/Workers/cesiumWorkerBootstrapper.js",
-      "bytes": 17508
-    },
-    {
-      "path": "public/Cesium/Workers/Color-1ab5c5c7.js",
-      "bytes": 15188
-    },
-    {
-      "path": "public/Cesium/Workers/combine-83860057.js",
-      "bytes": 394
-    },
-    {
-      "path": "public/Cesium/Workers/combineGeometry.js",
-      "bytes": 762
-    },
-    {
-      "path": "public/Cesium/Workers/ComponentDatatype-93750d1a.js",
-      "bytes": 8455
-    },
-    {
-      "path": "public/Cesium/Workers/CoplanarPolygonGeometryLibrary-551fa870.js",
-      "bytes": 1465
-    },
-    {
-      "path": "public/Cesium/Workers/CorridorGeometryLibrary-c1e6611d.js",
-      "bytes": 5194
-    },
-    {
-      "path": "public/Cesium/Workers/createBoxGeometry.js",
-      "bytes": 487
-    },
-    {
-      "path": "public/Cesium/Workers/createBoxOutlineGeometry.js",
-      "bytes": 2919
-    },
-    {
-      "path": "public/Cesium/Workers/createCircleGeometry.js",
-      "bytes": 2963
-    },
-    {
-      "path": "public/Cesium/Workers/createCircleOutlineGeometry.js",
-      "bytes": 2073
-    },
-    {
-      "path": "public/Cesium/Workers/createCoplanarPolygonGeometry.js",
-      "bytes": 6258
-    },
-    {
-      "path": "public/Cesium/Workers/createCoplanarPolygonOutlineGeometry.js",
-      "bytes": 2736
-    },
-    {
-      "path": "public/Cesium/Workers/createCorridorGeometry.js",
-      "bytes": 16747
-    },
-    {
-      "path": "public/Cesium/Workers/createCorridorOutlineGeometry.js",
-      "bytes": 7315
-    },
-    {
-      "path": "public/Cesium/Workers/createCylinderGeometry.js",
-      "bytes": 570
-    },
-    {
-      "path": "public/Cesium/Workers/createCylinderOutlineGeometry.js",
-      "bytes": 2740
-    },
-    {
-      "path": "public/Cesium/Workers/createEllipseGeometry.js",
-      "bytes": 838
-    },
-    {
-      "path": "public/Cesium/Workers/createEllipseOutlineGeometry.js",
-      "bytes": 644
-    },
-    {
-      "path": "public/Cesium/Workers/createEllipsoidGeometry.js",
-      "bytes": 534
-    },
-    {
-      "path": "public/Cesium/Workers/createEllipsoidOutlineGeometry.js",
-      "bytes": 534
-    },
-    {
-      "path": "public/Cesium/Workers/createFrustumGeometry.js",
-      "bytes": 481
-    },
-    {
-      "path": "public/Cesium/Workers/createFrustumOutlineGeometry.js",
-      "bytes": 2845
-    },
-    {
-      "path": "public/Cesium/Workers/createGeometry.js",
-      "bytes": 1014
-    },
-    {
-      "path": "public/Cesium/Workers/createGroundPolylineGeometry.js",
-      "bytes": 18391
-    },
-    {
-      "path": "public/Cesium/Workers/createPlaneGeometry.js",
-      "bytes": 2484
-    },
-    {
-      "path": "public/Cesium/Workers/createPlaneOutlineGeometry.js",
-      "bytes": 1131
-    },
-    {
-      "path": "public/Cesium/Workers/createPolygonGeometry.js",
-      "bytes": 15309
-    },
-    {
-      "path": "public/Cesium/Workers/createPolygonOutlineGeometry.js",
-      "bytes": 7383
-    },
-    {
-      "path": "public/Cesium/Workers/createPolylineGeometry.js",
-      "bytes": 6558
-    },
-    {
-      "path": "public/Cesium/Workers/createPolylineVolumeGeometry.js",
-      "bytes": 5099
-    },
-    {
-      "path": "public/Cesium/Workers/createPolylineVolumeOutlineGeometry.js",
-      "bytes": 3575
-    },
-    {
-      "path": "public/Cesium/Workers/createRectangleGeometry.js",
-      "bytes": 15803
-    },
-    {
-      "path": "public/Cesium/Workers/createRectangleOutlineGeometry.js",
-      "bytes": 5827
-    },
-    {
-      "path": "public/Cesium/Workers/createSimplePolylineGeometry.js",
-      "bytes": 5260
-    },
-    {
-      "path": "public/Cesium/Workers/createSphereGeometry.js",
-      "bytes": 1487
-    },
-    {
-      "path": "public/Cesium/Workers/createSphereOutlineGeometry.js",
-      "bytes": 1473
-    },
-    {
-      "path": "public/Cesium/Workers/createTaskProcessorWorker.js",
-      "bytes": 813
-    },
-    {
-      "path": "public/Cesium/Workers/createVectorTileClampedPolylines.js",
-      "bytes": 5739
-    },
-    {
-      "path": "public/Cesium/Workers/createVectorTileGeometries.js",
-      "bytes": 5306
-    },
-    {
-      "path": "public/Cesium/Workers/createVectorTilePoints.js",
-      "bytes": 1058
-    },
-    {
-      "path": "public/Cesium/Workers/createVectorTilePolygons.js",
-      "bytes": 4937
-    },
-    {
-      "path": "public/Cesium/Workers/createVectorTilePolylines.js",
-      "bytes": 3000
-    },
-    {
-      "path": "public/Cesium/Workers/createVerticesFromGoogleEarthEnterpriseBuffer.js",
-      "bytes": 7497
-    },
-    {
-      "path": "public/Cesium/Workers/createVerticesFromHeightmap.js",
-      "bytes": 26819
-    },
-    {
-      "path": "public/Cesium/Workers/createVerticesFromQuantizedTerrainMesh.js",
-      "bytes": 8081
-    },
-    {
-      "path": "public/Cesium/Workers/createWallGeometry.js",
-      "bytes": 5952
-    },
-    {
-      "path": "public/Cesium/Workers/createWallOutlineGeometry.js",
-      "bytes": 3842
-    },
-    {
-      "path": "public/Cesium/Workers/CylinderGeometry-34e307a4.js",
-      "bytes": 4808
-    },
-    {
-      "path": "public/Cesium/Workers/CylinderGeometryLibrary-dc0b434b.js",
-      "bytes": 481
-    },
-    {
-      "path": "public/Cesium/Workers/decodeDraco.js",
-      "bytes": 4278
-    },
-    {
-      "path": "public/Cesium/Workers/decodeGoogleEarthEnterprisePacket.js",
-      "bytes": 24502
-    },
-    {
-      "path": "public/Cesium/Workers/EllipseGeometry-dc5ed710.js",
-      "bytes": 15345
-    },
-    {
-      "path": "public/Cesium/Workers/EllipseGeometryLibrary-962723df.js",
-      "bytes": 2914
-    },
-    {
-      "path": "public/Cesium/Workers/EllipseOutlineGeometry-247f65c5.js",
-      "bytes": 5540
-    },
-    {
-      "path": "public/Cesium/Workers/EllipsoidGeodesic-dd8f2afb.js",
-      "bytes": 3848
-    },
-    {
-      "path": "public/Cesium/Workers/EllipsoidGeometry-9a4ae869.js",
-      "bytes": 7091
-    },
-    {
-      "path": "public/Cesium/Workers/EllipsoidOutlineGeometry-44f0c12f.js",
-      "bytes": 4803
-    },
-    {
-      "path": "public/Cesium/Workers/EllipsoidRhumbLine-30c47ff4.js",
-      "bytes": 6373
-    },
-    {
-      "path": "public/Cesium/Workers/EllipsoidTangentPlane-eecce7e8.js",
-      "bytes": 2996
-    },
-    {
-      "path": "public/Cesium/Workers/EncodedCartesian3-f286cedc.js",
-      "bytes": 796
-    },
-    {
-      "path": "public/Cesium/Workers/FrustumGeometry-eb154eb0.js",
-      "bytes": 19390
-    },
-    {
-      "path": "public/Cesium/Workers/GeometryAttribute-43536dc0.js",
-      "bytes": 3047
-    },
-    {
-      "path": "public/Cesium/Workers/GeometryAttributes-7827a6c2.js",
-      "bytes": 280
-    },
-    {
-      "path": "public/Cesium/Workers/GeometryInstance-47b34185.js",
-      "bytes": 475
-    },
-    {
-      "path": "public/Cesium/Workers/GeometryOffsetAttribute-1772960d.js",
-      "bytes": 413
-    },
-    {
-      "path": "public/Cesium/Workers/GeometryPipeline-b1a36b18.js",
-      "bytes": 30009
-    },
-    {
-      "path": "public/Cesium/Workers/IndexDatatype-b7d979a6.js",
-      "bytes": 1045
-    },
-    {
-      "path": "public/Cesium/Workers/IntersectionTests-96a04219.js",
-      "bytes": 13099
-    },
-    {
-      "path": "public/Cesium/Workers/Matrix2-9aa31791.js",
-      "bytes": 55294
-    },
-    {
-      "path": "public/Cesium/Workers/OrientedBoundingBox-4b932f63.js",
-      "bytes": 9510
-    },
-    {
-      "path": "public/Cesium/Workers/Plane-318d6937.js",
-      "bytes": 1618
-    },
-    {
-      "path": "public/Cesium/Workers/PolygonGeometryLibrary-db856445.js",
-      "bytes": 8353
-    },
-    {
-      "path": "public/Cesium/Workers/PolygonPipeline-da7fc5ca.js",
-      "bytes": 11316
-    },
-    {
-      "path": "public/Cesium/Workers/PolylinePipeline-64021a2e.js",
-      "bytes": 5245
-    },
-    {
-      "path": "public/Cesium/Workers/PolylineVolumeGeometryLibrary-06826ae8.js",
-      "bytes": 7446
-    },
-    {
-      "path": "public/Cesium/Workers/PrimitivePipeline-40f9db75.js",
-      "bytes": 9896
-    },
-    {
-      "path": "public/Cesium/Workers/RectangleGeometryLibrary-d589ac1e.js",
-      "bytes": 2385
-    },
-    {
-      "path": "public/Cesium/Workers/RuntimeError-346a3079.js",
-      "bytes": 2479
-    },
-    {
-      "path": "public/Cesium/Workers/TerrainEncoding-ba779f11.js",
-      "bytes": 10595
-    },
-    {
-      "path": "public/Cesium/Workers/transcodeKTX2.js",
-      "bytes": 25094
-    },
-    {
-      "path": "public/Cesium/Workers/transferTypedArrayTest.js",
-      "bytes": 170
-    },
-    {
-      "path": "public/Cesium/Workers/Transforms-d13cc04e.js",
-      "bytes": 119492
-    },
-    {
-      "path": "public/Cesium/Workers/upsampleQuantizedTerrainMesh.js",
-      "bytes": 8385
-    },
-    {
-      "path": "public/Cesium/Workers/VertexFormat-71718faa.js",
-      "bytes": 1432
-    },
-    {
-      "path": "public/Cesium/Workers/WallGeometryLibrary-d3b18e7c.js",
-      "bytes": 1977
-    },
-    {
-      "path": "public/Cesium/Workers/WebGLConstants-1c8239cc.js",
-      "bytes": 13456
-    },
-    {
-      "path": "public/Cesium/Workers/WebMercatorProjection-58801a11.js",
-      "bytes": 1201
-    },
-    {
-      "path": "public/Cesium/Workers/when-4bbc8319.js",
-      "bytes": 3773
     }
   ]
 }

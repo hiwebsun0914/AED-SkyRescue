@@ -18,6 +18,7 @@
 | DJI M300 | `F:/AED-SkyRescue/public/assets/Drone/DJI_M300.glb` | `public/assets/Drone/DJI_M300.glb` | 对应设置中的 DJI M300 |
 | 标准载人机 | `F:/AED-SkyRescue/public/assets/Drone/Normal_MannedDrone.glb` | `public/assets/Drone/Normal_MannedDrone.glb` | 对应设置中的标准载人机 |
 | XP 载人机 | `F:/AED-SkyRescue/public/assets/Drone/XP_MannedDrone.glb` | `public/assets/Drone/XP_MannedDrone.glb` | 对应设置中的 XP 载人机 |
+| 优化无人机副本 | `F:/AED-SkyRescue/public/assets/Drone/optimized/` | 整目录复制到 `public/assets/Drone/optimized/` | 包含上表同名 5 个 GLB 和 `build-report.json`；缺少时自动回退原模型 |
 | 学院白色标志 | `F:/AED-SkyRescue/public/brand/white-logo.png` | `public/brand/white-logo.png` | 保持原名称；缺少时页眉标志无法显示 |
 | Cesium 外部运行库 | `F:/AED-SkyRescue/public/Cesium/` | `public/Cesium/` | 整目录复制，包含 `Cesium.js`、`Cesium.d.ts`、`Assets/`、`Widgets/`、`Workers/`、`ThirdParty/`、`Scene/`；保留其原有版权信息，勿只复制 JS |
 | 预览截图 | 原项目 `preview/` | 可选放在 `preview/` | 仅供展示，游戏运行不需要 |
@@ -165,13 +166,37 @@ node tools/bridge-demo.mjs
 
 模型来自用户提供的 `D:\科研与成长\实验室项目\UAMplantform\uam-skytwin-platform\src\assets`，Cesium 来自同项目 `Cesium` 目录。没有修改源项目。未包含 Mini 4K 专属 GLB；默认使用已有标准无人机，设置内可切换其它模型及机头偏移角。
 
-## 城市画质
+## 清晰度与加载
 
-右上角可在飞行中切换流畅、高清和精细。默认高清的瓦片误差为 2.5 px，按界面像素渲染。流畅为 6 px，渲染分辨率为界面的 80%。精细为 0.4 px，渲染分辨率为界面的 125%。三档缓存目标分别为 512 / 1024 / 1536 MB。
+默认流畅精细，也可随时切换画质。已保存的画质选择继续有效。
 
-流畅和高清优先加载视野中心和较粗的瓦片。设置显示帧率、加载进度和显存估算。缓存目标不是显存硬上限。
+| 档位 | 几何误差（CSS px） | 缓存目标 | 渲染比例 |
+| --- | --- | --- | --- |
+| 流畅精细 | 0.12 | 2 GB | 85%–100%，停稳恢复 100% |
+| 高清 | 0.06 | 2.5 GB | 95%–100% |
+| 源数据最高层 | 0.01 | 3 GB | 100% |
 
-如果“当前视野就绪”后局部仍有纹理糊、树木破碎或墙面变形，那是摄影测量源模型本身的细节上限，需要重新导出/重建更高精度网格与纹理；继续降低阈值不能补出源数据中不存在的细节。
+优先请求目标精度层，空闲时预取附近及约 4 秒飞行预测位置的最高层文件。`tile-detail-index.json` 索引 4,669 个源数据叶瓦片；每批预取最多 24 块 / 24 MB，并发 2 个，仅缓存文件。替换地图后运行 `npm run index:tiles` 重新生成索引。
+
+抬头、转向和切换视角时先给出预览，停稳约 1.4 秒后补齐最终精度；第三人称与俯视使用约 700 ms 过渡。根据实际渲染器、帧耗时和解码积压调整请求：独显最多 4 并发，核显最多 2，软件渲染最多 1。已缓存的精细瓦片保持可复用。渲染比例变化时补偿几何误差，保持近景精度；缓存目标不是显存硬上限。
+
+起点精细视野连续就绪后开放开始，最多额外等待约 18 秒，超时后继续后台加载。无人机优先使用本地合并网格副本，保留三角面数量和有效动画。前进低头、后退抬头，左右平移分别向对应方向倾斜，松杆平滑回正。
+
+双击 `启动游戏.cmd` 自动打开独立浏览器配置并请求高性能 GPU；已有救援版服务时复用。`打开独显窗口.cmd` 连接已有服务。设置显示实际渲染器及请求并发。浏览器配置位于 `.browser-profile/`，不纳入 Git 或代码包。直接 `npm start` 仍可使用原方式启动服务，默认网页端口 4173、UDP 4174、输入流 4175；修改 PORT 时后两项随之调整。
+
+源模型中已存在的纹理模糊、扫描缺损仍需更高质量的重建数据改善。
+
+## 操作教程动画
+
+画面中央使用大号透明摇杆示意，无背景卡片。待机时循环演示左杆右下 ↘、右杆左下 ↙，保持 1 秒后松杆回中启动；键盘也可点击开始或按 Enter。启动后显示左杆上推 / W 起飞教程，上升约 1.5 米后依次练习左平转、右平转、前进、后退、左飞、右飞、镜头抬头、镜头俯视。
+
+每项操作完成后自动收起并切换下一项，松杆回中后继续；镜头教程要求实际调整约 6°，到达边界或切换视角不计完成。键盘 PageUp 抬头、PageDown 俯视；拨轮反向设置仅影响遥控器。暂停、设置、断连或自动投递时不推进教程；结算时隐藏。可跳过或重播教程。教程期间任务倒计时照常运行，投递、评分、五分钟时限和原任务点不变。
+
+## Cesium 地球底图
+
+先加载本地 Natural Earth II 全球底图，再并行连接 Esri World Imagery 卫星影像，不阻塞校园模型。在线影像需要联网，无需 Cesium ion 令牌；不可用时保留本地全球影像。底图状态可在设置中查看，Cesium 版权区域保留影像来源署名。
+
+本地底图已包含在外部 Cesium 目录内：复制 `public/Cesium/Assets/Textures/NaturalEarthII/`，保留 `tilemapresource.xml`、`0/`、`1/`、`2/` 下所有 JPG 文件名和目录层级。恢复整个 `public/Cesium/` 即可，无需额外下载素材。卫星瓦片由浏览器按需请求，不打入代码包。
 
 ## 输入稳定性修复（2026-11-03）
 

@@ -10,7 +10,7 @@ args = parser.parse_args()
 target = args.output.resolve()
 if target.exists():
     parser.error('Output already exists; choose a new filename.')
-allowed_root = {'.gitignore', 'index.html', 'server.mjs', 'package.json', 'asset-manifest.json'}
+allowed_root = {'.gitignore', 'index.html', 'server.mjs', 'package.json', 'asset-manifest.json', 'tile-detail-index.json', 'package-lock.json'}
 allowed_suffixes = {'.js', '.mjs', '.css', '.html', '.py', '.txt'}
 files = [p for p in root.iterdir() if p.is_file() and (p.name in allowed_root or p.suffix in {'.md', '.cmd'})]
 for folder in ('src', 'tests', 'tools'):

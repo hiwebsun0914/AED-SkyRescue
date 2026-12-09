@@ -9,6 +9,10 @@ import * as qualityApi from '../src/quality.js';
 import {ControllerLink} from '../src/controller-link.js';
 import {StartGesture} from '../src/start-gesture.js';
 import {GimbalCamera} from '../src/gimbal.js';
+import {FlightGuide,FLIGHT_LESSONS} from '../src/flight-guide.js';
+import {TilePrefetcher} from '../src/tile-prefetch.js';
+import {ViewStreaming,OrbitTransition} from '../src/view-streaming.js';
+import {FlightAttitude} from '../src/attitude.js';
 
 // Run the production page handlers, rather than a second implementation of
 // the mission state machine. DOM IDs remain strict so selector/ID mixups fail.
@@ -26,14 +30,14 @@ class Element {
 function game({regressSelector=false}={}){
  const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
  const nodes=new Map([...html.matchAll(/id="([^"]+)"/g)].map(m=>[m[1],new Element()]));
- const document={hidden:false,getElementById:id=>nodes.get(id)||null,createElement:tag=>new Element(tag),addEventListener(){},
+ const document={hidden:false,body:new Element(),getElementById:id=>nodes.get(id)||null,createElement:tag=>new Element(tag),addEventListener(){},
   querySelector:selector=>selector==='#stops li'?nodes.get('stops').children[0]:null,
   querySelectorAll:selector=>selector==='#stops li'?nodes.get('stops').children:[]};
  const storage=new Map([['skyrescue-settings',JSON.stringify({source:'keyboard',djiIntegrated:true,scenarioVersion:3})]]);
  const errors=[];let time=0,frames=0;
  class Cartesian3 {constructor(x=0,y=0,z=0){Object.assign(this,{x,y,z});}}
  const C={Cartesian3,Math:{toRadians:v=>v*Math.PI/180},HeadingPitchRange:class {constructor(heading,pitch,range){Object.assign(this,{heading,pitch,range});}},Matrix4:{IDENTITY:{},multiplyByPoint:(_m,p)=>p}};
- const context={...flightApi,...deliveryApi,...missionsApi,...qualityApi,ControllerLink,StartGesture,GimbalCamera,streamController:()=>{},
+ const context={...flightApi,...deliveryApi,...missionsApi,...qualityApi,ControllerLink,StartGesture,GimbalCamera,FlightGuide,FLIGHT_LESSONS,TilePrefetcher,ViewStreaming,OrbitTransition,FlightAttitude,streamController:()=>{},
   document,navigator:{getGamepads:()=>[]},window:{Cesium:C,addEventListener(){}},
   console:{error:(...args)=>errors.push(args)},performance:{now:()=>time},requestAnimationFrame:()=>frames++,
   localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)}};
